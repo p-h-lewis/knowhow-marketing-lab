@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: 'Is the KnowHow AI SEO course free?',
-    a: `Yes. ${FREE_COURSE_SUMMARY} For a live session every Tuesday and hands-on help with your real campaigns, The Lab membership is $29 CAD/month with a 14-day free trial.`
+    a: `Yes. ${FREE_COURSE_SUMMARY} For a live session every Wednesday and hands-on help with your real campaigns, The Lab membership is $29 CAD/month with a 14-day free trial.`
   },
   {
     q: 'How long does it take to learn AI SEO?',
@@ -502,7 +502,7 @@ export default function PostAiSeoCourse() {
           <div className="bg-[#E98C28] rounded-2xl p-8 text-center text-white">
             <h2 className="text-2xl font-bold mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Ready to Put This Into Practice?</h2>
             <p className="text-white/90 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-              Join The Lab, live AI SEO and Google Ads training every Tuesday with Pip and Phelan. Try free for 14 days.
+              Join The Lab, live AI SEO and Google Ads training every Wednesday with Pip and Phelan. Try free for 14 days.
             </p>
             <a
               href={COMMUNITY_URL}

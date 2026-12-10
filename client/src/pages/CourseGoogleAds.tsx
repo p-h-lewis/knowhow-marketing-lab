@@ -29,7 +29,7 @@ const faqs = [
   { q: 'How much budget do I need to run Google Ads?', a: 'You can start with as little as $10 to $20 per day to test. We teach you how to get the most out of a small budget before scaling up.' },
   { q: 'Is this course for beginners or advanced marketers?', a: 'Both. We start from the very basics in Module 1 and build up to advanced strategies like Performance Max and ROAS bidding by Module 8.' },
   { q: 'Does this course cover Google Analytics 4 integration?', a: 'Yes. Module 6 covers linking Google Ads to GA4 for full conversion tracking. We also have a dedicated GA4 video series in the free video library.' },
-  { q: 'Can I ask questions while taking the course?', a: 'Yes: The Lab members get a live session every Tuesday, 12 to 1 pm Pacific, where you can ask Pip and Phelan anything about your Google Ads campaigns in real time.' },
+  { q: 'Can I ask questions while taking the course?', a: 'Yes: The Lab members get a live session every Wednesday, 12 to 1 pm Pacific, where you can ask Pip and Phelan anything about your Google Ads campaigns in real time.' },
 ];
 
 export default function CourseGoogleAds() {
@@ -136,7 +136,7 @@ export default function CourseGoogleAds() {
                   Stop wasting money on Google Ads that don't work. This Google Ads course takes you from your first campaign to advanced bidding strategies, using the same data-driven approach we use for our agency clients.
                 </p>
                 <p className="text-base text-gray-500 mb-8" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-                  Included with the <Link href="/pricing" className="text-[#318599] hover:underline">The Lab membership</Link> at $29 CAD/mo. Also includes the AI + SEO course and a live session every Tuesday, 12 to 1 pm Pacific.
+                  Included with the <Link href="/pricing" className="text-[#318599] hover:underline">The Lab membership</Link> at $29 CAD/mo. Also includes the AI + SEO course and a live session every Wednesday, 12 to 1 pm Pacific.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a
@@ -165,7 +165,7 @@ export default function CourseGoogleAds() {
               <div className="grid grid-cols-2 gap-4">
                 {[
                   { value: '8', label: 'Course Modules', sub: 'Beginner to advanced' },
-                  { value: 'Weekly', label: 'Live Session', sub: 'Tuesdays, 12 to 1 pm Pacific' },
+                  { value: 'Weekly', label: 'Live Session', sub: 'Wednesdays, 12 to 1 pm Pacific' },
                   { value: '14 days', label: 'Free Trial', sub: 'Then $29 CAD a month' },
                   { value: '$29', label: 'Per Month', sub: 'Cancel anytime' },
                 ].map(s => (
@@ -198,7 +198,7 @@ export default function CourseGoogleAds() {
                 {[
                   { title: 'Course Structure', desc: '8 modules that build on each other, no jumping around, no confusion.' },
                   { title: 'AI in Every Module', desc: 'Use ChatGPT, Gemini, and Manus to write ad copy, analyze performance, and find wasted spend fast.' },
-                  { title: 'Weekly Live Q&A', desc: 'Ask Pip and Phelan anything about your campaigns every Tuesday, 12 to 1 pm Pacific.' },
+                  { title: 'Weekly Live Q&A', desc: 'Ask Pip and Phelan anything about your campaigns every Wednesday, 12 to 1 pm Pacific.' },
                   { title: 'Stop Wasting Budget', desc: 'Learn exactly where your money is going and how to fix it, using real data, not guesswork.' },
                 ].map(item => (
                   <div key={item.title} className="bg-white/10 rounded-xl p-4">
@@ -291,12 +291,12 @@ export default function CourseGoogleAds() {
         {/* The Lab CTA (replaces the old 1:1 strategy call booking calendar) */}
         <section className="py-16 bg-white" aria-labelledby="ads-book-call-heading">
           <div className="container max-w-3xl text-center">
-            <span className="text-xs font-bold text-[#318599] uppercase tracking-widest" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Live Help Every Tuesday</span>
+            <span className="text-xs font-bold text-[#318599] uppercase tracking-widest" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Live Help Every Wednesday</span>
             <h2 id="ads-book-call-heading" className="text-3xl font-extrabold text-gray-900 mt-2 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Want Us to Look at Your Google Ads?
             </h2>
             <p className="text-gray-500 mb-8" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-              Bring your account to The Lab. Every Tuesday, 12 to 1 pm Pacific, Pip and Phelan start with teaching or a tip, then answer questions and review real campaigns live.
+              Bring your account to The Lab. Every Wednesday, 12 to 1 pm Pacific, Pip and Phelan answer questions and review real campaigns live, then share a tip if time allows.
             </p>
             <Link
               href="/pricing"

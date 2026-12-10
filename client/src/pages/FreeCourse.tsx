@@ -24,7 +24,7 @@ const faqs = [
   { q: 'How long does it take?', a: FREE_COURSE_SUMMARY },
   { q: 'Who is this course for?', a: 'Marketing teams and business owners at medium-sized businesses who want to understand their own SEO without guessing or paying for expensive agencies.' },
   { q: 'Do I need any prior SEO knowledge?', a: 'No. The course starts from the basics and builds up. If you know how to use Google, you can do this course.' },
-  { q: 'What happens after I complete the course?', a: 'You can join The Lab for $29 CAD/month to get access to the full training library, and a live session every Tuesday, 12 to 1 pm Pacific: teaching or a tip, then Q&A and live audits.' },
+  { q: 'What happens after I complete the course?', a: 'You can join The Lab for $29 CAD/month to get access to the full training library, and a live session every Wednesday, 12 to 1 pm Pacific: Q&A and live audits, then a tip or a short lesson if time allows.' },
 ];
 
 const schema = {

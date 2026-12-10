@@ -1,8 +1,8 @@
-// CommunitySection - The Lab ($29 CAD/mo, 14-day free trial, live Tuesdays 12 to 1 pm Pacific)
+// CommunitySection - The Lab ($29 CAD/mo, 14-day free trial, live Wednesdays 12 to 1 pm Pacific)
 
 const labPerks = [
-  { icon: '🎯', title: 'Tuesday Lab Sessions, Members Only', desc: 'Every Tuesday 12 to 1 pm Pacific, Lab members bring their real campaigns, ad accounts, and SEO issues. Pip and Phelan work through them live, hands-on help, not just Q&A.' },
-  { icon: '📚', title: 'Teaching, Then Live Audits', desc: 'The first half of each Tuesday session is teaching or a tip. The second half is Q&A and live audits of your real website and campaigns.' },
+  { icon: '🎯', title: 'Wednesday Lab Sessions, Members Only', desc: 'Every Wednesday 12 to 1 pm Pacific, Lab members bring their real campaigns, ad accounts, and SEO issues. Pip and Phelan work through them live, hands-on help, not just Q&A.' },
+  { icon: '📚', title: 'Live Audits, Then Tips', desc: 'Each Wednesday session starts with Q&A and live audits of your real website and campaigns. If time allows, we finish with a tip or a short lesson on something we have been testing.' },
   { icon: '📝', title: 'Homework & Worksheets', desc: 'Fillable PDF worksheets and step-by-step homework for every session so you actually implement what you learn.' },
   { icon: '🤖', title: 'AI & Automation Training', desc: 'ChatGPT for brands, AI agents, Google Ads scripts, and automation workflows, practical tools you can use right away.' },
   { icon: '💬', title: 'Private Community Group', desc: 'Ask questions, share wins, and get feedback from Pip, Phelan, and fellow marketers in the private GoHighLevel group.' },
@@ -32,7 +32,7 @@ export default function CommunitySection() {
             Try The Lab free for 14 days.
           </h2>
           <p className="text-gray-500 text-lg" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-            One live session every Tuesday, 12 to 1 pm Pacific. The first half is teaching or a tip. The second half is Q&amp;A and live audits of your real website and campaigns.
+            One live session every Wednesday, 12 to 1 pm Pacific. First, Q&amp;A and live audits of your real website and campaigns. Then, if time allows, a tip or a short lesson.
           </p>
         </div>
 
@@ -66,7 +66,7 @@ export default function CommunitySection() {
             <ul className="space-y-2.5 mb-6 flex-1">
               {[
                 'Everything in the free group, plus:',
-                'Tuesday Lab sessions, hands-on help with your real campaigns',
+                'Wednesday Lab sessions, hands-on help with your real campaigns',
                 'Full on-demand course library',
                 'Google Ads Mastery course',
                 'AI & automation training',

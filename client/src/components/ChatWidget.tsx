@@ -15,19 +15,19 @@ interface Message {
 const QUICK_REPLIES = [
   { label: 'What is The Lab?', key: 'what' },
   { label: 'How much does it cost?', key: 'price' },
-  { label: 'What are Tuesday sessions?', key: 'tuesday' },
+  { label: 'What are Wednesday sessions?', key: 'tuesday' },
   { label: 'Can I cancel anytime?', key: 'cancel' },
   { label: 'Do I need to be technical?', key: 'technical' },
   { label: "What's the difference vs free?", key: 'diff' },
 ];
 
 const ANSWERS: Record<string, string> = {
-  what: "The KnowHow Lab is a $29 CAD/month membership community for business owners and marketing managers. Every Tuesday 12 to 1 pm Pacific, Pip and Phelan work through real member campaigns, ad accounts, website audits, and SEO issues live, hands-on help, not just Q&A. The first half is teaching or a tip, then Q&A and live audits. You also get full course access and a private community group.",
+  what: "The KnowHow Lab is a $29 CAD/month membership community for business owners and marketing managers. Every Wednesday 12 to 1 pm Pacific, Pip and Phelan work through real member campaigns, ad accounts, website audits, and SEO issues live, hands-on help, not just Q&A. Q&A and live audits come first, then a tip or a short lesson if time allows. You also get full course access and a private community group.",
   price: "The Lab is $29 CAD/month, and there's a 14-day free trial so you can try it before you pay. You can cancel anytime.",
-  tuesday: "Tuesday Lab sessions run every Tuesday, 12 to 1 pm Pacific (members only). The first half is teaching or a tip. Then you bring your real campaigns, ad accounts, website, or SEO questions. Pip and Phelan review them live on screen, not just advice, actual hands-on work. Every session is recorded so you can watch the replay anytime.",
+  tuesday: "Wednesday Lab sessions run every Wednesday, 12 to 1 pm Pacific (members only). You bring your real campaigns, ad accounts, website, or SEO questions. Pip and Phelan review them live on screen, not just advice, actual hands-on work. Every session is recorded so you can watch the replay anytime.",
   cancel: "Yes, cancel anytime, directly from your GoHighLevel account. No lock-in contracts, no cancellation fees, no forms to fill out. Your access continues until the end of your billing period.",
   technical: "Not at all. The curriculum starts from the foundations, how Google Search works, what Search Console is, and why SEO matters, and builds progressively to advanced topics like Google Ads scripts and AI agents. Beginners and experienced marketers both get value.",
-  diff: "The free courses, videos and Facebook group are open to anyone. The Lab ($29 CAD/mo, 14-day free trial) adds the live Tuesday session where Pip and Phelan work through YOUR specific campaigns, the full course library, fillable worksheets, and a private community group.",
+  diff: "The free courses, videos and Facebook group are open to anyone. The Lab ($29 CAD/mo, 14-day free trial) adds the live Wednesday session where Pip and Phelan work through YOUR specific campaigns, the full course library, fillable worksheets, and a private community group.",
 };
 
 const WELCOME: Message = {

@@ -56,7 +56,7 @@ export default function PostSeoCoachingForMarketingTeams() {
         {
           "@type": "Question",
           "name": "How many people can join a coaching session?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Team SEO coaching works best with 2 to 6 people from the same team. In The Lab, your team brings its questions to the live session every Tuesday, 12 to 1 pm Pacific. Check The Lab page for current membership details." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Team SEO coaching works best with 2 to 6 people from the same team. In The Lab, your team brings its questions to the live session every Wednesday, 12 to 1 pm Pacific. Check The Lab page for current membership details." }
         },
         {
           "@type": "Question",
@@ -181,10 +181,10 @@ export default function PostSeoCoachingForMarketingTeams() {
             <h2 id="how-pip-structures">How Pip Structures Team Coaching at KnowHow</h2>
             <p>For teams joining <Link href="/pricing">The Lab</Link>, coaching happens at one weekly live session:</p>
             <ul>
-              <li><strong>First half: teaching or a tip</strong>, covering the latest in SEO and AI SEO</li>
-              <li><strong>Second half: Q&A and live audits</strong>, including live account reviews and direct coaching on specific team questions</li>
+              <li><strong>First: Q&A and live audits</strong>, including live account reviews and direct coaching on specific team questions</li>
+              <li><strong>Then, if time allows: a tip or a short lesson</strong>, covering the latest in SEO and AI SEO</li>
             </ul>
-            <p>The session runs every Tuesday, 12 to 1 pm Pacific, and covers the full KnowHow method: SEO, AI SEO, Google Ads, analytics, and content strategy.</p>
+            <p>The session runs every Wednesday, 12 to 1 pm Pacific, and covers the full KnowHow method: SEO, AI SEO, Google Ads, analytics, and content strategy.</p>
 
             <h2 id="tools-needed">What Tools the Team Needs Before Starting</h2>
             <p>Before your first coaching session, make sure the team has access to:</p>
@@ -200,7 +200,7 @@ export default function PostSeoCoachingForMarketingTeams() {
           <div className="bg-[#f0f9fb] border border-[#c8e8ef] rounded-2xl p-8 my-12 text-center">
             <p className="text-xs font-bold text-[#318599] uppercase tracking-widest mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>For Marketing Teams</p>
             <h3 className="text-2xl font-extrabold text-gray-900 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Bring your whole team to The Lab</h3>
-            <p className="text-gray-600 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>The Lab includes a live session every Tuesday, 12 to 1 pm Pacific, for $29 CAD/month after a 14-day free trial.</p>
+            <p className="text-gray-600 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>The Lab includes a live session every Wednesday, 12 to 1 pm Pacific, for $29 CAD/month after a 14-day free trial.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Link href="/pricing">
                 <button className="bg-[#E98C28] hover:bg-[#d47d20] text-white font-bold px-8 py-3 rounded-xl transition-colors" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
@@ -221,7 +221,7 @@ export default function PostSeoCoachingForMarketingTeams() {
               {[
                 { q: "What is SEO coaching for marketing teams?", a: "SEO coaching for marketing teams is a structured program where an SEO specialist works directly with your marketing team to build a shared SEO strategy, review real performance data together, and develop the skills to execute SEO independently." },
                 { q: "How is team SEO coaching different from individual coaching?", a: "Individual coaching focuses on one person's skills. Team coaching focuses on alignment, making sure everyone understands the strategy, knows their role, and is measuring the right things. It also addresses organizational challenges like prioritization and buy-in that individual coaching doesn't cover." },
-                { q: "How many people can join a coaching session?", a: "Team SEO coaching works best with 2 to 6 people from the same team. In The Lab, your team brings its questions to the live session every Tuesday, 12 to 1 pm Pacific. Check The Lab page for current membership details." },
+                { q: "How many people can join a coaching session?", a: "Team SEO coaching works best with 2 to 6 people from the same team. In The Lab, your team brings its questions to the live session every Wednesday, 12 to 1 pm Pacific. Check The Lab page for current membership details." },
                 { q: "What results can a marketing team expect from SEO coaching?", a: "The aim is a clear, documented SEO strategy and a repeatable content process the team can run on its own. We cannot promise rankings or traffic. There is no set timeline and no guaranteed result. Changes can start to show in Google Search Console within a few weeks or take several months, depending on your starting point, your competition, and how consistently you make the changes." },
                 { q: "How long does it take to see results from team SEO coaching?", a: "There is no set timeline and no guaranteed result. Changes can start to show in Google Search Console within a few weeks or take several months, depending on your starting point, your competition, and how consistently you make the changes." },
                 { q: "What is the difference between SEO coaching and an SEO agency?", a: "An SEO agency does the work for you. An SEO coach teaches your team how to do it themselves. Coaching is better if you want to build internal capability and reduce long-term agency costs. Agencies are better if you don't have the internal bandwidth to execute SEO." }

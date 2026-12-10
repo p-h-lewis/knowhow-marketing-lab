@@ -95,7 +95,7 @@ export default function Terms() {
               <p className="text-gray-700 leading-relaxed mb-3">The KnowHow Lab is a paid monthly membership hosted on GoHighLevel. As a member you receive:</p>
               <ul className="list-disc pl-6 space-y-1 text-gray-700 mb-4">
                 <li>Access to all paid courses on our GoHighLevel platform</li>
-                <li>One weekly live session every Tuesday, 12 to 1 pm Pacific</li>
+                <li>One weekly live session every Wednesday, 12 to 1 pm Pacific</li>
                 <li>Access to the private member community</li>
                 <li>All future courses and content added during your membership</li>
               </ul>

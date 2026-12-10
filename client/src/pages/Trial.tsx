@@ -12,8 +12,8 @@ import { LAB_TRIAL_URL as GHL_URL } from '@/lib/ghlLinks';
 const included = [
   {
     icon: '🎯',
-    title: 'Tuesday Lab Sessions, Members Only',
-    desc: 'Every Tuesday 12 to 1 pm Pacific. Pip & Phelan work through YOUR real campaigns, ad accounts, and websites live, hands-on, not just Q&A.',
+    title: 'Wednesday Lab Sessions, Members Only',
+    desc: 'Every Wednesday 12 to 1 pm Pacific. Pip & Phelan work through YOUR real campaigns, ad accounts, and websites live, hands-on, not just Q&A.',
   },
   {
     icon: '📚',
@@ -37,8 +37,8 @@ const included = [
   },
   {
     icon: '📹',
-    title: 'Teaching, Then Live Audits',
-    desc: 'Each Tuesday session opens with teaching or a tip, then moves to Q&A and live audits of members\' real websites and campaigns.',
+    title: 'Live Audits, Then Tips',
+    desc: 'Each Wednesday session opens with Q&A and live audits of members\' real websites and campaigns, then a tip or a short lesson if time allows.',
   },
 ];
 
@@ -69,7 +69,7 @@ const testimonials = [
 const faqs = [
   {
     q: 'What happens during the 14-day trial?',
-    a: 'You get full access to everything, the course library, the private community, worksheets, and if a Tuesday session falls within your trial, you can attend live. There are no restrictions during the trial.',
+    a: 'You get full access to everything, the course library, the private community, worksheets, and if a Wednesday session falls within your trial, you can attend live. There are no restrictions during the trial.',
   },
   {
     q: 'Do I need a credit card to start?',
@@ -92,7 +92,7 @@ const faqs = [
 export default function Trial() {
   useSEO({
     title: "Start Your Free 14-Day Trial, The KnowHow Lab",
-    description: "Try The KnowHow Lab free for 14 days. Tuesday live sessions, full Google Ads & SEO courses, AI training, and a private community. Then $29 CAD/mo. Cancel anytime.",
+    description: "Try The KnowHow Lab free for 14 days. Wednesday live sessions, full Google Ads & SEO courses, AI training, and a private community. Then $29 CAD/mo. Cancel anytime.",
     canonical: "https://knowhowmarketinglab.com/trial",
     ogType: "website",
   });
@@ -173,7 +173,7 @@ export default function Trial() {
             </h1>
 
             <p className="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed">
-              Get 14 days of full access to Tuesday live sessions, the complete course library, AI training, and a private community. If it's not for you, cancel before day 14 and pay nothing.
+              Get 14 days of full access to Wednesday live sessions, the complete course library, AI training, and a private community. If it's not for you, cancel before day 14 and pay nothing.
             </p>
 
             {/* Primary CTA */}
@@ -312,13 +312,13 @@ export default function Trial() {
                 <div className="w-12 h-12 rounded-xl bg-[#E98C28] flex items-center justify-center text-white font-extrabold text-lg mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }} aria-hidden="true">P</div>
                 <h3 className="font-extrabold text-gray-900 mb-1" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Pip Seymour</h3>
                 <p className="text-xs text-[#E98C28] font-semibold mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Google Ads & SEO Specialist</p>
-                <p className="text-sm text-gray-500">Founder of Seymour Digital Media. Teaches Tuesday Lab sessions and the complete Google Ads curriculum.</p>
+                <p className="text-sm text-gray-500">Founder of Seymour Digital Media. Teaches Wednesday Lab sessions and the complete Google Ads curriculum.</p>
               </div>
               <div className="flex-1 bg-gray-50 rounded-2xl p-6 border border-gray-100 text-left">
                 <div className="w-12 h-12 rounded-xl bg-[#318599] flex items-center justify-center text-white font-extrabold text-lg mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }} aria-hidden="true">P</div>
                 <h3 className="font-extrabold text-gray-900 mb-1" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Phelan Lewis</h3>
                 <p className="text-xs text-[#318599] font-semibold mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>AI & Automation Specialist</p>
-                <p className="text-sm text-gray-500">Expert in AI marketing tools, Google Ads scripts, and automation workflows. Teaches the AI Marketing & Automation curriculum and co-hosts Tuesday sessions.</p>
+                <p className="text-sm text-gray-500">Expert in AI marketing tools, Google Ads scripts, and automation workflows. Teaches the AI Marketing & Automation curriculum and co-hosts Wednesday sessions.</p>
               </div>
             </div>
           </div>

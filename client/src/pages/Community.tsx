@@ -17,9 +17,9 @@ const perks = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 10l4.553-2.069A1 1 0 0121 8.882v6.236a1 1 0 01-1.447.894L15 14M3 8a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V8z" />
       </svg>
     ),
-    title: 'Tuesday Lab Sessions, Members Only',
-    desc: 'Every Tuesday 12 to 1 pm Pacific, Lab members bring their real campaigns, ad accounts, website audits, and SEO issues. Pip and Phelan work through them live, hands-on help, not just Q&A. Every session is recorded.',
-    highlight: 'Tuesdays 12 to 1 pm Pacific, Members Only',
+    title: 'Wednesday Lab Sessions, Members Only',
+    desc: 'Every Wednesday 12 to 1 pm Pacific, Lab members bring their real campaigns, ad accounts, website audits, and SEO issues. Pip and Phelan work through them live, hands-on help, not just Q&A. Every session is recorded.',
+    highlight: 'Wednesdays 12 to 1 pm Pacific, Members Only',
   },
   {
     icon: (
@@ -27,8 +27,8 @@ const perks = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
       </svg>
     ),
-    title: 'Teaching First, Then Live Audits',
-    desc: 'Each Tuesday session starts with teaching or a tip on Google Ads, SEO, GA4 or AI tools. The second half is Q&A and live audits of members\' real websites and campaigns.',
+    title: 'Live Audits First, Then Tips',
+    desc: 'Each Wednesday session starts with Q&A and live audits of members\' real websites and campaigns. If time allows, we finish with a tip or a short lesson on Google Ads, SEO, GA4 or AI tools.',
     highlight: 'Same weekly session, two parts',
   },
   {
@@ -115,7 +115,7 @@ const learningHighlights = [
 ];
 
 const schedule = [
-  { day: 'Every Tuesday', time: '12 to 1 pm Pacific', event: 'Lab Session, hands-on help with real campaigns', type: 'live' },
+  { day: 'Every Wednesday', time: '12 to 1 pm Pacific', event: 'Lab Session, hands-on help with real campaigns', type: 'live' },
   { day: 'Anytime', time: 'On-demand', event: 'Full course library & replays', type: 'ondemand' },
   { day: 'Ongoing', time: 'Community group', event: 'Ask questions, share wins, get feedback', type: 'community' },
 ];
@@ -123,14 +123,14 @@ const schedule = [
 const faqs = [
   {
     q: 'Is there really a free trial?',
-    a: 'Yes, when you sign up, you get 14 days completely free. You can attend a Tuesday Lab session, explore the course library, and see if it\'s right for you. If you cancel before day 14, you pay nothing. After the trial, billing starts at $29 CAD/month.',
+    a: 'Yes, when you sign up, you get 14 days completely free. You can attend a Wednesday Lab session, explore the course library, and see if it\'s right for you. If you cancel before day 14, you pay nothing. After the trial, billing starts at $29 CAD/month.',
   },
   {
     q: 'Who is The Lab for?',
     a: 'The Lab is built for business owners and marketing teams who want to go beyond the basics. Whether you\'re managing your own Google Ads, training an in-house team, or looking for a more affordable alternative to full-service agency work, this is for you.',
   },
   {
-    q: 'What happens if I miss the Tuesday live session?',
+    q: 'What happens if I miss the Wednesday live session?',
     a: 'Every session is recorded and uploaded to the course library. You can watch the replay anytime, at your own pace. Nothing is gated behind attendance.',
   },
   {
@@ -208,7 +208,7 @@ const communitySchema = {
       "@type": "Service",
       "@id": "https://knowhowmarketinglab.com/community#service",
       "name": "The KnowHow Lab Membership",
-      "description": "A paid membership community ($29 CAD/month) for business owners and marketing teams. Includes Tuesday Lab sessions where members get hands-on help with their real campaigns, Google Ads and AI + SEO courses, fillable worksheets, and a private community group.",
+      "description": "A paid membership community ($29 CAD/month) for business owners and marketing teams. Includes Wednesday Lab sessions where members get hands-on help with their real campaigns, Google Ads and AI + SEO courses, fillable worksheets, and a private community group.",
       "provider": {
         "@type": "Organization",
         "name": "KnowHow Marketing Lab",
@@ -235,12 +235,12 @@ const communitySchema = {
         {
           "@type": "Question",
           "name": "What is The KnowHow Lab?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The KnowHow Lab is a paid membership community ($29 CAD/month) for business owners and marketing teams who want to go deeper than free content. It includes Tuesday Lab sessions (12 to 1 pm Pacific) where Pip and Phelan work through members' real campaigns live, Google Ads and AI + SEO courses, fillable worksheets, and a private community group." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The KnowHow Lab is a paid membership community ($29 CAD/month) for business owners and marketing teams who want to go deeper than free content. It includes Wednesday Lab sessions (12 to 1 pm Pacific) where Pip and Phelan work through members' real campaigns live, Google Ads and AI + SEO courses, fillable worksheets, and a private community group." }
         },
         {
           "@type": "Question",
           "name": "Is there a free trial for The KnowHow Lab?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The KnowHow Lab includes a 14-day free trial. You can join, attend a Tuesday Lab session, explore the course library, and see if it's right for you. If you cancel before day 14, you pay nothing. After the trial, billing starts at $29 CAD/month." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The KnowHow Lab includes a 14-day free trial. You can join, attend a Wednesday Lab session, explore the course library, and see if it's right for you. If you cancel before day 14, you pay nothing. After the trial, billing starts at $29 CAD/month." }
         },
         {
           "@type": "Question",
@@ -263,11 +263,11 @@ export default function Community() {
   }, []);
 
   useSEO({
-    title: 'The Lab, Live Marketing Training Every Tuesday | KnowHow Marketing Lab',
-    description: 'Live Google Ads and SEO training every Tuesday. Pip & Phelan work through your real campaigns live. Plus AI tools and a private community. Try free for 14 days, $29 CAD/month after.',
+    title: 'The Lab, Live Marketing Training Every Wednesday | KnowHow Marketing Lab',
+    description: 'Live Google Ads and SEO training every Wednesday. Pip & Phelan work through your real campaigns live. Plus AI tools and a private community. Try free for 14 days, $29 CAD/month after.',
     canonical: 'https://knowhowmarketinglab.com/community',
     ogTitle: 'The KnowHow Lab, Join Our Marketing Community',
-    ogDescription: 'Tuesday Lab sessions, hands-on help with your real campaigns. Plus Google Ads & SEO training, AI tools, and a private community for $29 CAD/month.',
+    ogDescription: 'Wednesday Lab sessions, hands-on help with your real campaigns. Plus Google Ads & SEO training, AI tools, and a private community for $29 CAD/month.',
     ogType: 'website',
   });
 
@@ -282,7 +282,7 @@ export default function Community() {
           <div className="container py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
             <div>
               <p className="text-sm font-bold text-white" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Try The Lab Free for 14 Days · Then $29 CAD/mo · Cancel anytime</p>
-              <p className="text-xs text-gray-400 hidden sm:block" style={{ fontFamily: 'DM Sans, sans-serif' }}>Tuesday live sessions · Full Google Ads &amp; SEO courses · Private community</p>
+              <p className="text-xs text-gray-400 hidden sm:block" style={{ fontFamily: 'DM Sans, sans-serif' }}>Wednesday live sessions · Full Google Ads &amp; SEO courses · Private community</p>
             </div>
             <a href={GHL_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#E98C28] hover:bg-[#D47D1E] text-white font-bold rounded-xl py-2.5 px-6 text-sm transition-all duration-200 whitespace-nowrap flex-shrink-0" style={{ fontFamily: 'Space Grotesk, sans-serif' }} aria-label="Start your 14-day free trial of The KnowHow Lab">
               Start Free Trial →
@@ -335,7 +335,7 @@ export default function Community() {
           <div className="container">
             <div className="flex flex-wrap justify-center gap-6 md:gap-12 text-white text-sm font-semibold" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               <span>✓ 14-day free trial, no risk</span>
-              <span>✓ Tuesday Lab sessions, hands-on with your real campaigns</span>
+              <span>✓ Wednesday Lab sessions, hands-on with your real campaigns</span>
               <span>✓ 30+ years of combined agency experience</span>
               <span>✓ Cancel anytime · $29 CAD/mo after trial</span>
             </div>
@@ -536,7 +536,7 @@ export default function Community() {
               </p>
               <ul className="space-y-3 mb-8 text-left">
                 {[
-                  'Tuesday Lab sessions, hands-on help with your real campaigns',
+                  'Wednesday Lab sessions, hands-on help with your real campaigns',
                   'Full on-demand course library',
                   'Google Ads Mastery course',
                   'AI & automation training',
@@ -681,7 +681,7 @@ export default function Community() {
                   {[
                     'Advanced courses & course library',
                     'Fillable worksheets & homework',
-                    'Tuesday Lab sessions, hands-on help (paid only)',
+                    'Wednesday Lab sessions, hands-on help (paid only)',
                     'AI & automation training modules',
                   ].map(f => (
                     <li key={f} className="flex items-start gap-2 text-sm text-gray-400" style={{ fontFamily: 'DM Sans, sans-serif' }}>
@@ -723,7 +723,7 @@ export default function Community() {
                 <ul className="space-y-3 mb-6">
                   {[
                     'Everything in the free group, plus:',
-                    'Tuesday Lab sessions 12 to 1 pm Pacific, hands-on with Pip & Phelan',
+                    'Wednesday Lab sessions 12 to 1 pm Pacific, hands-on with Pip & Phelan',
                     'Full on-demand course library',
                     'Google Ads Mastery course',
                     'AI & automation training',
