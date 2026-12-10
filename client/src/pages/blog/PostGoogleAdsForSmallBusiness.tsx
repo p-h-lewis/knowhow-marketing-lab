@@ -187,13 +187,13 @@ export default function PostGoogleAdsForSmallBusiness() {
             <p>The decision between coaching and an agency comes down to one question: do you want to build internal capability, or do you want someone else to handle it?</p>
             <p>Coaching makes sense if you have someone on your team (or you yourself) who can dedicate 2 to 3 hours per week to managing and optimizing Google Ads campaigns. The learning curve is real, but the long-term cost is much lower than agency fees, and you end up with a team that deeply understands your campaigns.</p>
             <p>An agency makes sense if you genuinely don't have the bandwidth to manage campaigns yourself and you have a budget large enough to justify agency fees (typically $1,500 to $3,000+ per month in management fees on top of your ad spend).</p>
-            <p><Link href="/blog/google-ads-coaching-for-small-business">KnowHow Google Ads coaching</Link> is designed for small business owners and marketing managers who want to learn to manage their own campaigns with expert guidance. It happens in <Link href="/pricing">The Lab</Link>, at the live session every Tuesday, 12 to 1 pm Pacific.</p>
+            <p><Link href="/blog/google-ads-coaching-for-small-business">KnowHow Google Ads coaching</Link> is designed for small business owners and marketing managers who want to learn to manage their own campaigns with expert guidance. It happens in <Link href="/pricing">The Lab</Link>, at the live session every Wednesday, 12 to 1 pm Pacific.</p>
           </div>
 
           <div className="bg-[#fff3e0] border border-[#f5d5a0] rounded-2xl p-8 my-12 text-center">
             <p className="text-xs font-bold text-[#E98C28] uppercase tracking-widest mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Google Ads Course, Included in The Lab</p>
             <h3 className="text-2xl font-extrabold text-gray-900 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Learn to run Google Ads without wasting money</h3>
-            <p className="text-gray-600 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>The KnowHow Google Ads course covers conversion tracking, campaign setup, bidding strategy, and how to read your data, with a live session every Tuesday, 12 to 1 pm Pacific. Included in The Lab at $29 CAD/mo, with a 14-day free trial.</p>
+            <p className="text-gray-600 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>The KnowHow Google Ads course covers conversion tracking, campaign setup, bidding strategy, and how to read your data, with a live session every Wednesday, 12 to 1 pm Pacific. Included in The Lab at $29 CAD/mo, with a 14-day free trial.</p>
             <Link href="/pricing">
               <button className="bg-[#E98C28] hover:bg-[#d47d20] text-white font-bold px-8 py-3 rounded-xl transition-colors" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 Try The Lab free for 14 days

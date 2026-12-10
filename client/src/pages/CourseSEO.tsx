@@ -27,7 +27,7 @@ const faqs = [
   { q: 'Who is this course for?', a: 'This course is built for marketing teams and business owners at medium-sized businesses. If you want to do your own SEO without guessing, this is for you.' },
   { q: 'How long does the course take?', a: `${FREE_COURSE_SUMMARY} You can go at your own pace, there is no deadline.` },
   { q: 'Do I need any technical skills?', a: 'No. We teach everything from scratch. If you can use Google, you can take this course.' },
-  { q: 'What is the difference between the AI + SEO course and The Lab?', a: 'The free course is a five-day start. Live sessions, site reviews and the full SEO course and class library are in The Lab. The Lab ($29 CAD/mo) adds a live session every Tuesday, 12 to 1 pm Pacific (teaching or a tip, then Q&A and live audits), the AI marketing course, private community access, and all recorded session replays. See the full comparison on our pricing page.' },
+  { q: 'What is the difference between the AI + SEO course and The Lab?', a: 'The free course is a five-day start. Live sessions, site reviews and the full SEO course and class library are in The Lab. The Lab ($29 CAD/mo) adds a live session every Wednesday, 12 to 1 pm Pacific (Q&A and live audits, then a tip or a short lesson if time allows), the AI marketing course, private community access, and all recorded session replays. See the full comparison on our pricing page.' },
   { q: 'Does this course cover AI and generative search?', a: 'Yes. Each day comes with an AI prompt to help, and Day 4 covers how you show up on Google. Deeper AI SEO training is in The Lab.' },
   { q: 'How does AI affect SEO in 2026?', a: 'AI has changed SEO in three big ways. First, Google now shows AI Overviews at the top of search results, which means your content needs to be structured so AI can summarize it accurately. Second, people are searching directly in ChatGPT, Perplexity, and Gemini instead of Google, so your site needs to be cited by those systems too. Third, AI tools like ChatGPT and Gemini can now help you do keyword research, write title tags, and optimize content much faster. This course covers all three shifts.' },
   { q: 'What is AI SEO (also called GEO)?', a: 'AI SEO (also called GEO) is the practice of making your content easy for AI search engines like ChatGPT, Perplexity, and Google Gemini to find, understand, and cite. It includes using structured data (schema markup), writing complete answers to specific questions, creating named frameworks, and building topical authority on a subject. The free course touches on it, and The Lab goes deeper.' },
@@ -304,7 +304,7 @@ export default function CourseSEO() {
               Want Live Help Every Week?
             </h2>
             <p className="text-gray-600 mb-8 leading-relaxed" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-              The AI + SEO course gives you the foundation. The Lab gives you a live session every Tuesday, 12 to 1 pm Pacific, the AI Marketing &amp; Automation course, and a private group of marketers doing the same work you are.
+              The AI + SEO course gives you the foundation. The Lab gives you a live session every Wednesday, 12 to 1 pm Pacific, the AI Marketing &amp; Automation course, and a private group of marketers doing the same work you are.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
@@ -331,12 +331,12 @@ export default function CourseSEO() {
         {/* The Lab CTA (replaces the old 1:1 strategy call booking calendar) */}
         <section className="py-16 bg-gray-50 border-t border-gray-100" aria-labelledby="book-call-heading">
           <div className="container max-w-3xl text-center">
-            <span className="text-xs font-bold text-[#318599] uppercase tracking-widest" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Live Help Every Tuesday</span>
+            <span className="text-xs font-bold text-[#318599] uppercase tracking-widest" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Live Help Every Wednesday</span>
             <h2 id="book-call-heading" className="text-3xl font-extrabold text-gray-900 mt-2 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Not Sure Where to Start?
             </h2>
             <p className="text-gray-500 mb-8" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-              Bring your website to The Lab. Every Tuesday, 12 to 1 pm Pacific, Pip and Phelan start with teaching or a tip, then answer questions and audit real sites live.
+              Bring your website to The Lab. Every Wednesday, 12 to 1 pm Pacific, Pip and Phelan answer questions and audit real sites live, then share a tip if time allows.
             </p>
             <Link
               href="/pricing"

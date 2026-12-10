@@ -108,7 +108,7 @@ const faqs = [
   },
   {
     q: 'Do I need a Google Ads agency or can I manage it myself?',
-    a: 'You can manage Google Ads yourself if you invest in learning the platform properly. KnowHow Marketing Lab offers a Google Ads course covering the fundamentals, included in The Lab ($29 CAD/month), which also has a live session every Tuesday, 12 to 1 pm Pacific, where Pip and Phelan work through your actual campaigns in real time. Many medium-sized businesses manage their own Google Ads successfully with the right training and tools. An agency makes sense when you have proven campaigns you want to scale aggressively, or when you do not have the time to manage the platform yourself.'
+    a: 'You can manage Google Ads yourself if you invest in learning the platform properly. KnowHow Marketing Lab offers a Google Ads course covering the fundamentals, included in The Lab ($29 CAD/month), which also has a live session every Wednesday, 12 to 1 pm Pacific, where Pip and Phelan work through your actual campaigns in real time. Many medium-sized businesses manage their own Google Ads successfully with the right training and tools. An agency makes sense when you have proven campaigns you want to scale aggressively, or when you do not have the time to manage the platform yourself.'
   },
   {
     q: 'What is the difference between Google Ads and SEO?',
@@ -440,7 +440,7 @@ export default function PostGoogleAdsFramework() {
           <div className="bg-[#E98C28] rounded-2xl p-8 text-center text-white">
             <h2 className="text-2xl font-bold mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Get Help With Your Google Ads Campaigns</h2>
             <p className="text-white/90 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-              Join The Lab, Pip and Phelan work through your actual campaigns live every Tuesday. Try free for 14 days.
+              Join The Lab, Pip and Phelan work through your actual campaigns live every Wednesday. Try free for 14 days.
             </p>
             <a
               href={COMMUNITY_URL}

@@ -52,7 +52,7 @@ export default function CoursesSection() {
             Structured Learning Paths
           </h2>
           <p className="text-gray-500" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-            Start free with our courses, videos, and Facebook group. Join The Lab when you're ready for live help every Tuesday.
+            Start free with our courses, videos, and Facebook group. Join The Lab when you're ready for live help every Wednesday.
           </p>
         </div>
 

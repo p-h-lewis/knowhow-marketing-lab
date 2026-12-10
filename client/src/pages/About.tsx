@@ -116,7 +116,7 @@ export default function About() {
                     'AI marketing tools: ChatGPT, AI agents, automation',
                     'Google Tag Manager and conversion tracking setup',
                     'Training for medium-sized businesses and marketing teams',
-                    'One live session every Tuesday, 12 to 1 pm Pacific: teaching or a tip, then Q&A and live audits',
+                    'One live session every Wednesday, 12 to 1 pm Pacific: Q&A and live audits, then a tip or a short lesson if time allows',
                     'Actionable homework with fillable worksheets',
                   ].map(item => (
                     <li key={item} className="flex items-start gap-2.5 text-sm text-gray-700" style={{ fontFamily: 'DM Sans, sans-serif' }}>

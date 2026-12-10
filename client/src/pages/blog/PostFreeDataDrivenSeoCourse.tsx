@@ -47,7 +47,7 @@ export default function PostFreeDataDrivenSeoCourse() {
         {
           "@type": "Question",
           "name": "Is the KnowHow SEO course really free?",
-          "acceptedAnswer": { "@type": "Answer", "text": `Yes. The KnowHow data-driven AI SEO course is completely free. There is no credit card required and no trial period. ${FREE_COURSE_SUMMARY} The paid upgrade is The Lab at $29 CAD per month, with a 14-day free trial, which adds a live session every Tuesday, 12 to 1 pm Pacific, deeper training, and direct access to Pip and Phelan.` }
+          "acceptedAnswer": { "@type": "Answer", "text": `Yes. The KnowHow data-driven AI SEO course is completely free. There is no credit card required and no trial period. ${FREE_COURSE_SUMMARY} The paid upgrade is The Lab at $29 CAD per month, with a 14-day free trial, which adds a live session every Wednesday, 12 to 1 pm Pacific, deeper training, and direct access to Pip and Phelan.` }
         },
         {
           "@type": "Question",
@@ -67,7 +67,7 @@ export default function PostFreeDataDrivenSeoCourse() {
         {
           "@type": "Question",
           "name": "What is the difference between the free course and The Lab?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The free course is a five-day start to SEO. The Lab ($29 CAD/month) adds a live session every Tuesday, 12 to 1 pm Pacific, deeper training on advanced topics like AI SEO, AI content strategy, and Google Ads, plus direct access to Pip and Phelan for questions about your specific website and campaigns." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The free course is a five-day start to SEO. The Lab ($29 CAD/month) adds a live session every Wednesday, 12 to 1 pm Pacific, deeper training on advanced topics like AI SEO, AI content strategy, and Google Ads, plus direct access to Pip and Phelan for questions about your specific website and campaigns." }
         },
         {
           "@type": "Question",
@@ -199,7 +199,7 @@ export default function PostFreeDataDrivenSeoCourse() {
             <h2 id="free-vs-lab">Free Course vs The Lab</h2>
             <p>The free course is a five-day start. {FREE_COURSE_NOT_INCLUDED} <Link href="/pricing">The Lab</Link> adds:</p>
             <ul>
-              <li>A live session every Tuesday, 12 to 1 pm Pacific, with Pip and Phelan: teaching or a tip, then Q&A and live audits</li>
+              <li>A live session every Wednesday, 12 to 1 pm Pacific, with Pip and Phelan: Q&A and live audits, then a tip or a short lesson if time allows</li>
               <li>Deeper training on AI SEO, AI content strategy, Google Ads, and GA4</li>
               <li>Direct access to ask questions about your specific website and campaigns</li>
               <li>A community of marketing managers doing the same work</li>
@@ -226,7 +226,7 @@ export default function PostFreeDataDrivenSeoCourse() {
                 { q: "What is data-driven SEO?", a: "Data-driven SEO is the practice of making every SEO decision based on real data from Google Search Console, GA4, and keyword research tools, rather than guessing or following generic best practices. It starts with what Google is already showing you, then builds a strategy around those signals." },
                 { q: "What do I need to take the course?", a: "You need your own website or Google Business Profile. No coding skills or technical background is required." },
                 { q: "How long does the free SEO course take?", a: FREE_COURSE_SUMMARY },
-                { q: "What is the difference between the free course and The Lab?", a: "The free course is a five-day start to SEO. The Lab ($29 CAD/month) adds a live session every Tuesday, 12 to 1 pm Pacific, deeper training on advanced topics, and direct access to Pip and Phelan for questions about your specific website." },
+                { q: "What is the difference between the free course and The Lab?", a: "The free course is a five-day start to SEO. The Lab ($29 CAD/month) adds a live session every Wednesday, 12 to 1 pm Pacific, deeper training on advanced topics, and direct access to Pip and Phelan for questions about your specific website." },
                 { q: "Will the course work for my industry?", a: "Yes. The data-driven SEO method works for any industry because it is based on your own Google Search Console data, not generic keyword lists. Whether you are in professional services, e-commerce, SaaS, or local business, the process is the same." }
               ].map(({ q, a }) => (
                 <div key={q} className="border border-gray-100 rounded-xl p-6">

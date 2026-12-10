@@ -18,7 +18,7 @@ const communityFeatures = [
   { label: 'Google Analytics 4 (GA4) training', included: true },
   { label: 'Google Business Profile training', included: true },
   { label: 'Google Tag Manager intro', included: true },
-  { label: 'Tuesday Lab sessions, hands-on help with your real campaigns', included: true },
+  { label: 'Wednesday Lab sessions, hands-on help with your real campaigns', included: true },
   { label: 'Homework & fillable PDF worksheets', included: true },
   { label: 'Google Ads course (on demand)', included: true },
   { label: 'AI Marketing & Automation course', included: true },
@@ -34,7 +34,7 @@ const pricingFaqs = [
   },
   {
     q: 'What do I get in The Lab that I cannot get for free?',
-    a: 'The Lab adds Tuesday Lab sessions (12 to 1 pm Pacific) where Pip and Phelan work through your real campaigns, ad accounts, and SEO issues live, not just Q&A, actual hands-on help. The first half of each session is teaching or a tip, then Q&A and live audits. Plus homework with fillable PDF worksheets, the AI Marketing & Automation course, private community group access, and all recorded session replays.',
+    a: 'The Lab adds Wednesday Lab sessions (12 to 1 pm Pacific) where Pip and Phelan work through your real campaigns, ad accounts, and SEO issues live, not just Q&A, actual hands-on help. Each session starts with Q&A and live audits, then a tip or a short lesson if time allows. Plus homework with fillable PDF worksheets, the AI Marketing & Automation course, private community group access, and all recorded session replays.',
   },
   {
     q: 'Can I cancel my community membership anytime?',
@@ -63,7 +63,7 @@ export default function Pricing() {
   }, []);
   useSEO({
     title: "Live Coaching for Marketers, SEO, Google Ads & Analytics | KnowHow Marketing Lab",
-    description: "Join The Lab for $29 CAD/month, one live session every Tuesday, 12 to 1 pm Pacific, on your real website and ads, plus the AI SEO and Google Ads courses, and a private community.",
+    description: "Join The Lab for $29 CAD/month, one live session every Wednesday, 12 to 1 pm Pacific, on your real website and ads, plus the AI SEO and Google Ads courses, and a private community.",
     canonical: "https://knowhowmarketinglab.com/pricing",
     ogType: "website",
   });
@@ -101,7 +101,7 @@ export default function Pricing() {
                 "name": "The Lab Membership",
                 "price": "29",
                 "priceCurrency": "CAD",
-                "description": "Monthly membership with one live session every Tuesday, 12 to 1 pm Pacific (teaching or a tip, then Q&A and live audits), the Google Ads and AI marketing courses, a private community, and session replays.",
+                "description": "Monthly membership with one live session every Wednesday, 12 to 1 pm Pacific (Q&A and live audits, then a tip or a short lesson if time allows), the Google Ads and AI marketing courses, a private community, and session replays.",
                 "url": LAB_TRIAL_URL
               }
             ]
@@ -134,7 +134,7 @@ export default function Pricing() {
           <div className="container py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
             <div>
               <p className="text-sm font-bold text-white" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Try The Lab Free for 14 Days · Then $29 CAD/mo · Cancel anytime</p>
-              <p className="text-xs text-gray-400 hidden sm:block" style={{ fontFamily: 'DM Sans, sans-serif' }}>Tuesday live sessions · Full Google Ads &amp; SEO courses · Private community</p>
+              <p className="text-xs text-gray-400 hidden sm:block" style={{ fontFamily: 'DM Sans, sans-serif' }}>Wednesday live sessions · Full Google Ads &amp; SEO courses · Private community</p>
             </div>
               <a
               href={LAB_TRIAL_URL}
@@ -166,7 +166,7 @@ export default function Pricing() {
               Try The Lab Free for 14 Days.
             </h1>
             <p className="text-gray-500 text-lg" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-                  The Lab gives you live weekly coaching sessions where Pip &amp; Phelan work through your real campaigns, ads, and website every Tuesday. Plus full Google Ads &amp; SEO courses, AI training, and a private community.
+                  The Lab gives you live weekly coaching sessions where Pip &amp; Phelan work through your real campaigns, ads, and website every Wednesday. Plus full Google Ads &amp; SEO courses, AI training, and a private community.
             </p>
             <div className="mt-3 flex flex-wrap justify-center gap-x-4 gap-y-1">
               <a href="/blog/seo-and-analytics-coaching-for-marketers" className="text-sm text-[#318599] hover:underline font-medium" style={{ fontFamily: 'DM Sans, sans-serif' }}>What is SEO &amp; analytics coaching? →</a>
@@ -200,7 +200,7 @@ export default function Pricing() {
             </div>
             <div className="space-y-3">
               {[
-                { item: 'Live Lab session every Tuesday, 12 to 1 pm Pacific: teaching or a tip, then Q&A and live audits', highlight: true },
+                { item: 'Live Lab session every Wednesday, 12 to 1 pm Pacific: Q&A and live audits, then a tip or a short lesson if time allows', highlight: true },
                 { item: 'Google Ads course (on demand)', highlight: false },
                 { item: 'AI Marketing & Automation course', highlight: false },
                 { item: 'Session replays', highlight: false },
