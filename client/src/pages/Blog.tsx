@@ -34,6 +34,20 @@ const blogPosts = [
   },
   //  NEW HIGH-PRIORITY SEO POSTS 
   {
+    slug: 'llm-seo',
+    title: 'LLM SEO: How to Get Your Business Named in AI Answers (2026)',
+    excerpt: 'LLM SEO in plain English: what it is, what Google says you can skip, and six steps to get your business named in ChatGPT, Gemini and Google AI Overviews. Every number checked against its source.',
+    category: 'AI Marketing',
+    author: 'Pip Seymour',
+    date: 'December 11, 2026',
+    dateISO: '2026-12-11',
+    readTime: '9 min read',
+    isPillar: false,
+    image: 'https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=800&q=70',
+    imageAlt: 'Laptop screen showing an AI chat tool answering a search question',
+    externalUrl: null,
+  },
+  {
     slug: 'ai-seo-course',
     title: 'AI SEO Course, How to Rank on Google and in ChatGPT, Perplexity & Gemini (2026)',
     excerpt: 'The complete AI SEO course for medium-sized businesses. Learn the KnowHow Data-First AI SEO Method: keyword research, on-page optimization, AI SEO (also called GEO), and how to get cited by ChatGPT, Perplexity, and Google AI Overviews.',

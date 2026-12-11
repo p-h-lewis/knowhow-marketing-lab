@@ -61,6 +61,7 @@ const PostFreeDataDrivenSeoCourse = lazy(() => import('./pages/blog/PostFreeData
 const PostGoogleAdsCampaignTypes2026 = lazy(() => import('./pages/blog/PostGoogleAdsCampaignTypes2026'));
 const PostSeoCoachingForMarketingTeams = lazy(() => import('./pages/blog/PostSeoCoachingForMarketingTeams'));
 const PostGoogleAdsForSmallBusiness = lazy(() => import('./pages/blog/PostGoogleAdsForSmallBusiness'));
+const PostLlmSeo = lazy(() => import('./pages/blog/PostLlmSeo'));
 
 // Minimal page-transition fallback - matches site background to avoid flash
 function PageLoader() {
@@ -155,6 +156,8 @@ function Router() {
         <Route path="/blog/seo-coaching-for-marketing-teams/" component={PostSeoCoachingForMarketingTeams} />
         <Route path="/blog/google-ads-for-small-business" component={PostGoogleAdsForSmallBusiness} />
         <Route path="/blog/google-ads-for-small-business/" component={PostGoogleAdsForSmallBusiness} />
+        <Route path="/blog/llm-seo" component={PostLlmSeo} />
+        <Route path="/blog/llm-seo/" component={PostLlmSeo} />
 
         {/* Catch-all for /blog/:slug - must come AFTER specific blog routes */}
         <Route path="/blog/:slug" component={BlogPost} />

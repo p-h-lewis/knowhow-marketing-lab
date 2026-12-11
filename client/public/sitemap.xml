@@ -200,6 +200,13 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://knowhowmarketinglab.com/blog/llm-seo</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- 6-week content plan posts - April/May 2026 -->
   <url>
     <loc>https://knowhowmarketinglab.com/blog/how-to-use-ai-for-seo</loc>
