@@ -214,8 +214,8 @@ const blogPosts = [
     dateISO: '2026-12-15',
     readTime: '7 min read',
     isPillar: false,
-    image: '/blog/ga4-internal-traffic/ga4-internal-traffic-step-6-rule-form-match-type.webp',
-    imageAlt: 'GA4 Create internal traffic rule form with the Match type dropdown boxed',
+    image: '/blog/ga4-internal-traffic/ga4-internal-traffic-hero.webp',
+    imageAlt: 'KnowHow Marketing Lab header: Stop your own visits counting in GA4',
     externalUrl: null,
   },
   {

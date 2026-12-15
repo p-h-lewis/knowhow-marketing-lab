@@ -57,6 +57,16 @@ const POST_CONTENT = `
 
 <p>Today you will tell GA4 which visits are yours, so they stop counting as customers. It takes about 10 minutes to set up, then a day or two of testing.</p>
 
+<div style="background:#FEF3E2;border-left:6px solid #E98C28;border-radius:12px;padding:18px 22px;margin:24px 0">
+<p style="margin:0 0 8px"><strong>Quick check: do you need this?</strong> Answer yes or no to each:</p>
+<ul style="margin:0">
+<li>Do you or your team visit your own website most weeks?</li>
+<li>Do you test your contact form or check pages after changes?</li>
+<li>Has nobody set up internal traffic in your GA4 yet?</li>
+</ul>
+<p style="margin:8px 0 0">One yes is enough. Grab your IP address and follow along.</p>
+</div>
+
 <h2 id="what-you-need">Before you start</h2>
 
 <p>You need two things:</p>
@@ -120,6 +130,10 @@ const POST_CONTENT = `
 <li>Close the rules list and click <strong>Submit</strong> (top right of the panel), then <strong>Publish</strong>. Until you do, your rule sits under Pending Changes and does nothing. We found one waiting there for 5 days.</li>
 </ol>
 
+<div style="background:#e8f4f7;border-left:6px solid #318599;border-radius:12px;padding:18px 22px;margin:24px 0">
+<p style="margin:0"><strong>Checkpoint:</strong> open Define internal traffic again. Do you see one rule for every place on your list, and did you click Submit? If yes, you're halfway there.</p>
+</div>
+
 <h2 id="step-2">Step 2: Turn on the filter in Testing</h2>
 <p>Step 1 only labels your visits. The <strong>data filter</strong> is what keeps them out of your reports.</p>
 <ol>
@@ -165,6 +179,8 @@ const POST_CONTENT = `
 <li><strong>Going Active on day one.</strong> Test first.</li>
 </ul>
 
+<p>Want help checking yours? Bring your Explore screenshot to <a href="/community">The Lab</a>, or start with our free <a href="/courses/seo">SEO course</a>, where we set up GA4 and Search Console together.</p>
+
 <p>New to GA4? Start with <a href="/blog/ga4-explained-for-business-owners">GA4 Explained for Business Owners</a>, or set it up from scratch with our <a href="/blog/ga4-set-up-guide">GA4 set-up guide</a>.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -195,7 +211,7 @@ export default function PostExcludeInternalTrafficGa4() {
       "datePublished": "2026-12-15",
       "dateModified": "2026-12-15",
       "mainEntityOfPage": { "@type": "WebPage", "@id": URL },
-      "image": { "@type": "ImageObject", "url": `${IMG_ABS}/ga4-internal-traffic-step-6-rule-form-match-type.webp`, "width": 1250, "height": 600 },
+      "image": { "@type": "ImageObject", "url": `${IMG_ABS}/ga4-internal-traffic-hero.webp`, "width": 1200, "height": 630 },
       "articleSection": "GA4",
       "keywords": ["exclude internal traffic GA4", "GA4 internal traffic filter", "filter out internal traffic Google Analytics 4", "GA4 IP filter", "define internal traffic GA4"]
     };
@@ -225,6 +241,12 @@ export default function PostExcludeInternalTrafficGa4() {
     if (canonical) canonical.setAttribute('href', URL);
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute('content', DESCRIPTION);
+    for (const [sel, val] of [
+      ['meta[property="og:image"]', `${IMG_ABS}/ga4-internal-traffic-hero.webp`],
+      ['meta[name="twitter:image"]', `${IMG_ABS}/ga4-internal-traffic-hero.webp`],
+      ['meta[property="og:image:alt"]', 'KnowHow Marketing Lab: Stop your own visits counting in GA4'],
+      ['meta[name="twitter:image:alt"]', 'KnowHow Marketing Lab: Stop your own visits counting in GA4'],
+    ] as const) { document.querySelector(sel)?.setAttribute('content', val); }
     document.title = `${TITLE} | KnowHow Marketing Lab`;
     return () => { scripts.forEach(el => document.head.removeChild(el)); };
   }, []);
@@ -266,6 +288,19 @@ export default function PostExcludeInternalTrafficGa4() {
               <p className="text-xs text-gray-500" style={{ fontFamily: 'DM Sans, sans-serif' }}>KnowHow Marketing Lab</p>
             </div>
           </div>
+
+          <figure className="mb-10">
+            <img
+              src={`${IMG}/ga4-internal-traffic-hero.webp`}
+              alt="KnowHow Marketing Lab header: Stop your own visits counting in GA4, with the GA4 internal traffic rule form"
+              width={1200}
+              height={630}
+              className="w-full rounded-2xl shadow-md"
+              loading="eager"
+              fetchPriority="high"
+              itemProp="image"
+            />
+          </figure>
 
           <nav aria-label="Article sections" className="bg-gray-50 rounded-2xl p-6 mb-10 border border-gray-100">
             <p className="text-sm font-bold text-gray-700 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>In this guide:</p>
