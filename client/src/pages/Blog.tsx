@@ -205,6 +205,20 @@ const blogPosts = [
   },
   //  CLUSTER POSTS (supporting the pillar) 
   {
+    slug: 'exclude-internal-traffic-ga4',
+    title: 'How to Exclude Your Own Visits from GA4 (Internal Traffic Filter, Step by Step)',
+    excerpt: 'Your own visits make your GA4 numbers look bigger than they are. Find your IP address, tell GA4 which visits are yours, test the filter, then turn it on. A screenshot for every click.',
+    category: 'GA4',
+    author: 'Pip Seymour',
+    date: 'December 15, 2026',
+    dateISO: '2026-12-15',
+    readTime: '7 min read',
+    isPillar: false,
+    image: '/blog/ga4-internal-traffic/ga4-internal-traffic-step-6-rule-form-match-type.webp',
+    imageAlt: 'GA4 Create internal traffic rule form with the Match type dropdown boxed',
+    externalUrl: null,
+  },
+  {
     slug: 'how-to-set-up-google-search-console',
     title: 'How to Set Up Google Search Console (Step-by-Step Guide for 2026)',
     excerpt: 'Google Search Console is one of the most important free tools for any business with a website. It shows you exactly how your site appears in Google search, which keywords bring people to you, which pages Google has indexed, and whether there are any technical problems. This guide walks you through the full setup.',
