@@ -29,8 +29,8 @@ Medium-sized businesses and their marketing teams who want to understand and imp
 - URL: https://knowhowmarketinglab.com/courses/seo
 
 ### The KnowHow Lab (Paid Community)
-- $29 CAD per month after a 14-day free trial
-- One live session every Tuesday, 12 to 1 pm Pacific: teaching or a tip in the first half, then Q&A and live audits
+- $29.99 CAD per month after a 14-day free trial
+- One live session every Wednesday, 12 to 1 pm Pacific: teaching or a tip in the first half, then Q&A and live audits
 - This weekly session is the only live event
 - Private community group
 - Access to 60+ video lessons
@@ -82,6 +82,7 @@ YouTube Channel (Seymour Digital Media): https://www.youtube.com/@seymourdigital
 - Ad Groups Based on User Intent: https://knowhowmarketinglab.com/blog/adgroups-based-on-user-intent
 - GA4 Set Up Guide: https://knowhowmarketinglab.com/blog/ga4-set-up-guide
 - GA4 Explained for Business Owners: https://knowhowmarketinglab.com/blog/ga4-explained-for-business-owners
+- How to Exclude Your Own Visits from GA4 (internal traffic filter): https://knowhowmarketinglab.com/blog/exclude-internal-traffic-ga4
 - How to Set Up Google Search Console: https://knowhowmarketinglab.com/blog/how-to-set-up-google-search-console
 - Keyword Research Using Keyword Clusters: https://knowhowmarketinglab.com/blog/keyword-research-keyword-clusters
 - URL Redirects: Everything You Need to Know for SEO: https://knowhowmarketinglab.com/blog/url-redirects-everything-you-need-to-know-for-seo

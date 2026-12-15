@@ -142,4 +142,45 @@
     </image:image>
   </url>
 
+  <!-- Blog: Exclude internal traffic in GA4 -->
+  <url>
+    <loc>https://knowhowmarketinglab.com/blog/exclude-internal-traffic-ga4</loc>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/ga4-internal-traffic/ga4-internal-traffic-step-1-data-streams.webp</image:loc>
+      <image:title>GA4 Admin Data streams list with the website stream boxed in orange</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/ga4-internal-traffic/ga4-internal-traffic-step-2-configure-tag-settings.webp</image:loc>
+      <image:title>GA4 web stream details with Configure tag settings boxed under Google tag</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/ga4-internal-traffic/ga4-internal-traffic-step-3-tag-manager-panel-settings.webp</image:loc>
+      <image:title>Tag Manager panel open inside GA4 with Settings boxed in the left menu</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/ga4-internal-traffic/ga4-internal-traffic-step-4-define-internal-traffic.webp</image:loc>
+      <image:title>Google tag settings list with Define internal traffic boxed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/ga4-internal-traffic/ga4-internal-traffic-step-5-create-rule-button.webp</image:loc>
+      <image:title>Internal traffic rules list with the blue Create button boxed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/ga4-internal-traffic/ga4-internal-traffic-step-6-rule-form-match-type.webp</image:loc>
+      <image:title>Create internal traffic rule form with the Match type dropdown boxed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/ga4-internal-traffic/ga4-internal-traffic-step-7-data-filters-testing.webp</image:loc>
+      <image:title>GA4 Data filters list with the Internal Traffic filter in Testing boxed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/ga4-internal-traffic/ga4-internal-traffic-step-8-filter-state-active.webp</image:loc>
+      <image:title>GA4 data filter state options with Testing and Active boxed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/ga4-internal-traffic/ga4-internal-traffic-hero.webp</image:loc>
+      <image:title>KnowHow Marketing Lab header: Stop your own visits counting in GA4, with the GA4 internal traffic rule form</image:title>
+    </image:image>
+  </url>
+
 </urlset>

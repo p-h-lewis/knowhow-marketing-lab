@@ -51,6 +51,8 @@ const POST_CONTENT = `<h2 id="ga-4-set-up">GA 4 Set-Up</h2>
                   decoding="async"
                 /></figure></div>
 
+<p><strong>Already set up?</strong> Next, keep your own visits out of your numbers: <a href="/blog/exclude-internal-traffic-ga4">How to Exclude Your Own Visits from GA4</a>.</p>
+
 <h2 id="step-by-step-ga4-setup-configuration-guide"><strong>Step-By-Step <strong>GA4 Setup & Configuration</strong></strong> <strong>Guide</strong></h2>
 
 <p>How To Create,  install, Setup & Connect GA4. This is your How To. You'll learn how to install and get GA4 set up (Google Analytics 4) in a snap.</p>

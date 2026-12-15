@@ -1,5 +1,5 @@
 // KnowHow Marketing Lab - Hero Section
-// The Lab is the only paid offer and the only live session (Tuesdays 12 to 1 pm Pacific).
+// The Lab is the only paid offer and the only live session (Wednesdays 12 to 1 pm Pacific).
 // Desktop: 2-col grid (copy left, image right). Mobile: stacked.
 // Grade 6 readability · Human-first copy · LLM-optimised semantic structure
 
@@ -25,7 +25,7 @@ export default function HeroSection() {
             <div className="inline-flex items-center gap-2 bg-[#fef3e2] border border-[#f5c87a] rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 rounded-full bg-[#E98C28] animate-pulse flex-shrink-0" aria-hidden="true" />
               <span className="text-xs font-bold text-[#a05c0a]" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                14-day free trial · Then $29 CAD/mo · Cancel anytime
+                14-day free trial · Then $29.99 CAD/mo · Cancel anytime
               </span>
             </div>
 
@@ -46,7 +46,7 @@ export default function HeroSection() {
               style={{ fontFamily: 'DM Sans, sans-serif' }}
               itemProp="description"
             >
-              You know how most business owners spend thousands on marketing courses and agencies and still can't tell if any of it is actually working? What we do is look at your actual website, ads, and content live every week so you leave each Tuesday session knowing exactly what to fix and why. In fact, we ran these sessions for two years and members kept showing up every single week.
+              You know how most business owners spend thousands on marketing courses and agencies and still can't tell if any of it is actually working? What we do is look at your actual website, ads, and content live every week so you leave each Wednesday session knowing exactly what to fix and why. In fact, we ran these sessions for two years and members kept showing up every single week.
             </p>
 
             {/* Primary CTA */}
@@ -90,9 +90,9 @@ export default function HeroSection() {
             {/* Social proof micro-stats */}
             <div className="flex flex-wrap gap-4 sm:gap-8">
               {[
-                { value: '$29 CAD/mo', label: 'The Lab, Monthly' },
+                { value: '$29.99 CAD/mo', label: 'The Lab, Monthly' },
                 { value: '30+', label: 'Years Combined Experience' },
-                { value: 'Tuesday', label: 'Live Lab Sessions' },
+                { value: 'Wednesday', label: 'Live Lab Sessions' },
                 { value: 'Cancel', label: 'Anytime, No Contracts' },
               ].map(stat => (
                 <div key={stat.label} className="flex flex-col">
@@ -131,7 +131,7 @@ export default function HeroSection() {
                   </svg>
                 </div>
                 <div>
-                  <p className="text-xs font-bold text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Tuesday Lab, every week</p>
+                  <p className="text-xs font-bold text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Wednesday Lab, every week</p>
                   <p className="text-xs text-gray-500" style={{ fontFamily: 'DM Sans, sans-serif' }}>12 to 1 pm Pacific · Your real website and ads, live</p>
                 </div>
               </div>

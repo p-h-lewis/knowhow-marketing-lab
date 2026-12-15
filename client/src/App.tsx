@@ -47,6 +47,7 @@ const PostTheUltimateGuideToGoogleAdsCampaignTypes = lazy(() => import('./pages/
 const PostAdgroupsBasedOnUserIntent = lazy(() => import('./pages/blog/PostAdgroupsBasedOnUserIntent'));
 const PostGa4SetUpGuide = lazy(() => import('./pages/blog/PostGa4SetUpGuide'));
 const PostHowToSetUpGoogleSearchConsole = lazy(() => import('./pages/blog/PostHowToSetUpGoogleSearchConsole'));
+const PostExcludeInternalTrafficGa4 = lazy(() => import('./pages/blog/PostExcludeInternalTrafficGa4'));
 const PostKeywordResearchKeywordClusters = lazy(() => import('./pages/blog/PostKeywordResearchKeywordClusters'));
 const PostGa4ExplainedForBusinessOwners = lazy(() => import('./pages/blog/PostGa4ExplainedForBusinessOwners'));
 const PostAiSeoCourse = lazy(() => import('./pages/blog/PostAiSeoCourse'));
@@ -125,6 +126,8 @@ function Router() {
         <Route path="/blog/adgroups-based-on-user-intent/" component={PostAdgroupsBasedOnUserIntent} />
         <Route path="/blog/ga4-set-up-guide" component={PostGa4SetUpGuide} />
         <Route path="/blog/ga4-set-up-guide/" component={PostGa4SetUpGuide} />
+        <Route path="/blog/exclude-internal-traffic-ga4" component={PostExcludeInternalTrafficGa4} />
+        <Route path="/blog/exclude-internal-traffic-ga4/" component={PostExcludeInternalTrafficGa4} />
         <Route path="/blog/how-to-set-up-google-search-console" component={PostHowToSetUpGoogleSearchConsole} />
         <Route path="/blog/how-to-set-up-google-search-console/" component={PostHowToSetUpGoogleSearchConsole} />
         <Route path="/blog/keyword-research-keyword-clusters" component={PostKeywordResearchKeywordClusters} />

@@ -47,7 +47,7 @@ export default function Navbar() {
   }, []);
 
   const coachingDropdownLinks = [
-    { label: 'Live Coaching Overview', href: '/pricing', desc: 'Tuesday sessions, $29 CAD/mo', highlight: false },
+    { label: 'Live Coaching Overview', href: '/pricing', desc: 'Wednesday sessions, $29.99 CAD/mo', highlight: false },
     { label: 'SEO Coaching', href: '/blog/seo-and-analytics-coaching-for-marketers', desc: 'For marketers & business owners', highlight: false },
     { label: 'Google Ads Coaching', href: '/blog/google-ads-coaching-for-marketers', desc: 'For marketers & business owners', highlight: false },
     { label: 'SEO Coaching for Business', href: '/blog/seo-coaching-for-small-business', desc: 'Practical SEO help for your site', highlight: false },
@@ -169,7 +169,7 @@ export default function Navbar() {
                       className="flex items-center justify-between py-2 text-sm font-bold text-[#E98C28] hover:text-[#d47d20] transition-colors"
                       style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                     >
-                      Join The Lab, $29 CAD/mo
+                      Join The Lab, $29.99 CAD/mo
                       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                       </svg>
@@ -291,7 +291,7 @@ export default function Navbar() {
               >
                 Start Free 14-Day Trial →
               </a>
-              <p className="text-xs text-gray-400 text-center -mt-1" style={{ fontFamily: 'DM Sans, sans-serif' }}>Then $29 CAD/mo · Cancel anytime</p>
+              <p className="text-xs text-gray-400 text-center -mt-1" style={{ fontFamily: 'DM Sans, sans-serif' }}>Then $29.99 CAD/mo · Cancel anytime</p>
               <a
                 href={MEMBER_LOGIN_URL}
                 target="_blank"

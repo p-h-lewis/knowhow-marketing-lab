@@ -60,7 +60,7 @@ Lab sessions run every Thursday 12-1pm Pacific. If there's one coming up this we
 **3. Introduce yourself in the community**
 Drop a quick note in the community group, who you are, what you're working on, and what you're hoping to get out of The Lab. It helps Pip and Phelan know what to focus on, and other members are genuinely helpful.
 
-Your trial runs for 7 days. After that, your card will be charged $29/month, the founding member rate that locks in forever.
+Your trial runs for 7 days. After that, your card will be charged $29.99/month, the founding member rate that locks in forever.
 
 If you have any questions, just reply to this email.
 
@@ -137,13 +137,13 @@ If you've been in the sessions, explored the courses, or asked questions in the 
 
 Here's what happens next:
 
-**If you want to keep your access:** You don't need to do anything. Your card will be charged $29 today and your membership continues. You keep the founding member rate, $29/month, locked in forever, even as the price increases for new members.
+**If you want to keep your access:** You don't need to do anything. Your card will be charged $29.99 today and your membership continues. You keep the founding member rate, $29.99/month, locked in forever, even as the price increases for new members.
 
 **If you want to cancel:** Log into your GoHighLevel account and cancel from your subscription settings. It takes about 60 seconds. No questions, no forms, no penalty. Your access continues until the end of today.
 
 Either way, I want to be straight with you: The Lab is worth it if you're actively working on Google Ads or SEO and you want real expert feedback on your actual campaigns. It's not worth it if you're just looking for something to watch passively.
 
-If you've been showing up and getting value, stay. If it wasn't the right fit, no hard feelings, and the free Power Hours are always open to you on Tuesdays.
+If you've been showing up and getting value, stay. If it wasn't the right fit, no hard feelings, and the free Power Hours are always open to you on Wednesdays.
 
 Thanks for giving it a try.
 
@@ -173,7 +173,7 @@ When a member converts from trial to paid (i.e., the trial ends and they don't c
 
 Hey [First Name],
 
-You're in. Your membership is active and your $29/month founding rate is locked in.
+You're in. Your membership is active and your $29.99/month founding rate is locked in.
 
 A few things to know:
 
