@@ -233,7 +233,7 @@ export default function PostGoogleAdsCampaignTypes2026() {
           <div className="bg-[#fff3e0] border border-[#f5d5a0] rounded-2xl p-8 my-12 text-center">
             <p className="text-xs font-bold text-[#E98C28] uppercase tracking-widest mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Google Ads Course, Included in The Lab</p>
             <h3 className="text-2xl font-extrabold text-gray-900 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Learn how to set up and run Google Ads campaigns</h3>
-            <p className="text-gray-600 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>The course covers campaign setup, conversion tracking, bidding strategy, and how to read your data, with a live session every Tuesday, 12 to 1 pm Pacific. Try The Lab free for 14 days.</p>
+            <p className="text-gray-600 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>The course covers campaign setup, conversion tracking, bidding strategy, and how to read your data, with a live session every Wednesday, 12 to 1 pm Pacific. Try The Lab free for 14 days.</p>
             <Link href="/pricing">
               <button className="bg-[#E98C28] hover:bg-[#d47d20] text-white font-bold px-8 py-3 rounded-xl transition-colors" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 Try The Lab free for 14 days

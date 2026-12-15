@@ -165,7 +165,7 @@ export default function PostHowToUseAiForSeo() {
           <div className="prose prose-slate prose-lg max-w-none prose-headings:font-bold prose-headings:text-slate-900 prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:text-xl prose-h3:mt-8 prose-h3:mb-3 prose-p:text-slate-700 prose-p:leading-relaxed prose-a:text-[#318599] prose-a:no-underline hover:prose-a:underline prose-strong:text-slate-900 prose-ul:text-slate-700 prose-ol:text-slate-700 prose-li:mb-1 prose-blockquote:border-l-[#318599] prose-blockquote:text-slate-600" style={{ fontFamily: 'DM Sans, sans-serif' }}>
 
             <h2 id="what-ai-does">What AI Actually Does for SEO</h2>
-            <p>We get asked about AI and SEO every single week in our Tuesday Lab sessions. And the honest answer is: it depends entirely on how you use it. Most people are either ignoring AI completely or using it to churn out content that sounds like everyone else's content. Neither works. What actually works is using AI to do the research and drafting faster, then bringing your own data and experience to make it worth reading.</p>
+            <p>We get asked about AI and SEO every single week in our Wednesday Lab sessions. And the honest answer is: it depends entirely on how you use it. Most people are either ignoring AI completely or using it to churn out content that sounds like everyone else's content. Neither works. What actually works is using AI to do the research and drafting faster, then bringing your own data and experience to make it worth reading.</p>
             <p>We use this approach on our own site and teach it in our free course. The businesses getting traction are not the ones publishing AI-written content at volume. They are the ones using AI to work faster, then bringing their own knowledge to the table. That is the difference.</p>
 
             <blockquote>
@@ -239,7 +239,7 @@ export default function PostHowToUseAiForSeo() {
           <div className="bg-[#f0f9fb] border border-[#c8e8ef] rounded-2xl p-8 my-12 text-center">
             <p className="text-xs font-bold text-[#318599] uppercase tracking-widest mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Free AI SEO Course</p>
             <h3 className="text-2xl font-extrabold text-gray-900 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Learn the full KnowHow AI SEO method, free</h3>
-            <p className="text-gray-600 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>The free course covers all 4 steps in detail, with video walkthroughs, live Q&A every Tuesday, and a community of marketers doing the same work.</p>
+            <p className="text-gray-600 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>The free course covers all 4 steps in detail, with video walkthroughs, live Q&A every Wednesday, and a community of marketers doing the same work.</p>
             <Link href="/courses/seo">
               <button className="bg-[#E98C28] hover:bg-[#d47d20] text-white font-bold px-8 py-3 rounded-xl transition-colors" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 Start the Free Course

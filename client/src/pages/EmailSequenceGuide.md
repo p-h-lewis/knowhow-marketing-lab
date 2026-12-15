@@ -143,7 +143,7 @@ Here's what happens next:
 
 Either way, I want to be straight with you: The Lab is worth it if you're actively working on Google Ads or SEO and you want real expert feedback on your actual campaigns. It's not worth it if you're just looking for something to watch passively.
 
-If you've been showing up and getting value, stay. If it wasn't the right fit, no hard feelings, and the free Power Hours are always open to you on Tuesdays.
+If you've been showing up and getting value, stay. If it wasn't the right fit, no hard feelings, and the free Power Hours are always open to you on Wednesdays.
 
 Thanks for giving it a try.
 

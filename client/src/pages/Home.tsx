@@ -44,7 +44,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             "name": "KnowHow Marketing Lab: AI + SEO, Google Ads & AI Marketing Training",
-            "description": "Free expert training in SEO, GA4, and AI marketing. 60+ free video lessons, and The Lab community on GoHighLevel with a live session every Tuesday. Built by agency veterans Pip Seymour and Phelan Lewis.",
+            "description": "Free expert training in SEO, GA4, and AI marketing. 60+ free video lessons, and The Lab community on GoHighLevel with a live session every Wednesday. Built by agency veterans Pip Seymour and Phelan Lewis.",
             "url": "https://knowhowmarketinglab.com/",
             "inLanguage": "en-US",
             "isPartOf": { "@type": "WebSite", "name": "KnowHow Marketing Lab", "url": "https://knowhowmarketinglab.com" },
@@ -83,7 +83,7 @@ export default function Home() {
                 "itemListElement": [
                   { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "Free AI + SEO Course", "description": FREE_COURSE_SUMMARY, "url": "https://knowhowmarketinglab.com/courses/seo" } },
                   { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "Google Ads Course", "description": "Google Ads course covering campaign types, bidding strategies, ad group structure, and AI tools for Google Ads optimization. Included in The Lab membership at $29 CAD/mo.", "url": "https://knowhowmarketinglab.com/courses/google-ads" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "The Lab: VIP Marketing Community", "description": "$29 CAD/month community with one live session every Tuesday, 12 to 1 pm Pacific, courses, and private community access. 14-day free trial.", "url": "https://knowhowmarketinglab.com/pricing" } }
+                  { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "The Lab: VIP Marketing Community", "description": "$29 CAD/month community with one live session every Wednesday, 12 to 1 pm Pacific, courses, and private community access. 14-day free trial.", "url": "https://knowhowmarketinglab.com/pricing" } }
                 ]
               },
               "founder": [
@@ -291,11 +291,11 @@ export default function Home() {
                   Get expert eyes on your real campaigns, every week
                 </h2>
                 <p className="text-gray-600 text-lg mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-                  Every Tuesday at 12 pm Pacific, Pip and Phelan review real websites and Google Ads accounts live. You bring your actual data. We tell you exactly what to fix and why. No slides. No theory. Just practical help on your specific situation.
+                  Every Wednesday at 12 pm Pacific, Pip and Phelan review real websites and Google Ads accounts live. You bring your actual data. We tell you exactly what to fix and why. No slides. No theory. Just practical help on your specific situation.
                 </p>
                 <ul className="space-y-3 mb-8">
                   {[
-                    { icon: '✓', text: 'Live SEO and Google Ads account reviews every Tuesday' },
+                    { icon: '✓', text: 'Live SEO and Google Ads account reviews every Wednesday' },
                     { icon: '✓', text: 'Ask questions about your specific campaigns and website' },
                     { icon: '✓', text: 'Access to all session recordings and course materials' },
                     { icon: '✓', text: '$29 CAD/month, cancel anytime' },
@@ -412,7 +412,7 @@ export default function Home() {
                   href: '/community',
                   tag: 'Community',
                   title: 'The KnowHow Lab, Join the Community',
-                  desc: 'Tuesday Lab sessions where Pip & Phelan work through your real campaigns live, plus advanced courses, AI tools, and a private group for $29 CAD/month.',
+                  desc: 'Wednesday Lab sessions where Pip & Phelan work through your real campaigns live, plus advanced courses, AI tools, and a private group for $29 CAD/month.',
                   color: '#318599',
                 },
               ].map(post => (

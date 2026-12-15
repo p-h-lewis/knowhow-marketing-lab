@@ -114,7 +114,7 @@ export default function Footer() {
             {/* The Lab highlight */}
             <div className="mb-4 rounded-lg border border-[#E98C28]/30 bg-[#E98C28]/10 px-3 py-2.5">
               <Link href="/pricing" className="block" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-                <span className="text-xs font-bold text-[#E98C28] uppercase tracking-wide block mb-0.5">Live Every Tuesday</span>
+                <span className="text-xs font-bold text-[#E98C28] uppercase tracking-wide block mb-0.5">Live Every Wednesday</span>
                 <span className="text-sm text-white font-medium">The Lab →</span>
                 <span className="text-xs text-gray-400 block mt-0.5">12 to 1 pm Pacific · 14-day free trial</span>
               </Link>

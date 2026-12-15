@@ -47,7 +47,7 @@ export default function Navbar() {
   }, []);
 
   const coachingDropdownLinks = [
-    { label: 'Live Coaching Overview', href: '/pricing', desc: 'Tuesday sessions, $29 CAD/mo', highlight: false },
+    { label: 'Live Coaching Overview', href: '/pricing', desc: 'Wednesday sessions, $29 CAD/mo', highlight: false },
     { label: 'SEO Coaching', href: '/blog/seo-and-analytics-coaching-for-marketers', desc: 'For marketers & business owners', highlight: false },
     { label: 'Google Ads Coaching', href: '/blog/google-ads-coaching-for-marketers', desc: 'For marketers & business owners', highlight: false },
     { label: 'SEO Coaching for Business', href: '/blog/seo-coaching-for-small-business', desc: 'Practical SEO help for your site', highlight: false },

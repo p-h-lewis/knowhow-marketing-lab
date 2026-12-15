@@ -101,7 +101,7 @@ https://youtu.be/_jqGM9V1QHY
 
 <p>This masterclass is your path to turning Google Ads from an expense into your most powerful growth engine.</p>
 
-<p><a href="/pricing">Try The Lab free for 14 days</a> and bring your Google Ads questions to the live session every Tuesday, 12 to 1 pm Pacific.</p>
+<p><a href="/pricing">Try The Lab free for 14 days</a> and bring your Google Ads questions to the live session every Wednesday, 12 to 1 pm Pacific.</p>
 
 <div class="wp-block-buttons">
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/pricing">Try The Lab free for 14 days</a></div>
@@ -427,7 +427,7 @@ export default function PostGoogleAdsMasterclassThe5WeekRoadmapToProfitableCampa
           {/* CTA - internal link to Google Ads course */}
           <div className="mt-16 bg-gradient-to-br from-[#E98C28] to-[#4F37D8] rounded-2xl p-8 text-white text-center">
             <h2 className="text-2xl font-bold mb-3">Want to go deeper on Google Ads?</h2>
-            <p className="text-white/80 mb-6">The Google Ads course is included in The Lab at $29 CAD/mo, with a live session every Tuesday, 12 to 1 pm Pacific, community support, and a step-by-step system built for medium-sized businesses. Try it free for 14 days.</p>
+            <p className="text-white/80 mb-6">The Google Ads course is included in The Lab at $29 CAD/mo, with a live session every Wednesday, 12 to 1 pm Pacific, community support, and a step-by-step system built for medium-sized businesses. Try it free for 14 days.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href="/pricing" className="inline-block bg-white text-[#E98C28] font-bold px-8 py-3 rounded-full hover:bg-slate-100 transition-colors">Try The Lab free for 14 days →</a>
               <a href="/courses/google-ads" className="inline-block bg-white/20 text-white font-bold px-8 py-3 rounded-full hover:bg-white/30 transition-colors">See the Google Ads course</a>

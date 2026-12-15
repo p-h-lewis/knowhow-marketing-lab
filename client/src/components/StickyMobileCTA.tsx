@@ -47,7 +47,7 @@ export default function StickyMobileCTA() {
 
   const ctaConfig = {
     title: "14-Day Free Trial, Then $29 CAD/mo",
-    subtitle: "Tuesday live training · Google Ads · SEO · AI",
+    subtitle: "Wednesday live training · Google Ads · SEO · AI",
     href: GHL_JOIN_URL,
     label: "Start your 14-day free trial of The KnowHow Lab",
     buttonText: "Try Free →",

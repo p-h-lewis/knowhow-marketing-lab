@@ -66,7 +66,7 @@ const POST_CONTENT = `<p>Running Google Ads without knowing what you're doing is
 <li><strong>Choose coaching</strong> if you already have campaigns running and you want someone to look at your specific account and tell you what to fix. Coaching is also the right choice if you are spending significant money and need to get results faster than trial and error allows.</li>
 </ul>
 
-<p>At KnowHow Marketing Lab, we offer both. The <a href="/courses/google-ads" style="color:#318599;text-decoration:underline;">Google Ads course, included in The Lab at $29 CAD/mo,</a> covers campaign types, bidding strategies, ad groups, and performance optimization. If you want live coaching on top of that, where Phelan looks at your actual account and tells you what to change, <a href="/pricing" style="color:#318599;text-decoration:underline;">The Lab membership</a> includes a live session every Tuesday, 12 to 1 pm Pacific, where members bring their real accounts.</p>
+<p>At KnowHow Marketing Lab, we offer both. The <a href="/courses/google-ads" style="color:#318599;text-decoration:underline;">Google Ads course, included in The Lab at $29 CAD/mo,</a> covers campaign types, bidding strategies, ad groups, and performance optimization. If you want live coaching on top of that, where Phelan looks at your actual account and tells you what to change, <a href="/pricing" style="color:#318599;text-decoration:underline;">The Lab membership</a> includes a live session every Wednesday, 12 to 1 pm Pacific, where members bring their real accounts.</p>
 
 <h2 id="what-good-google-ads-coaching-covers">What Good Google Ads Coaching Covers</h2>
 
@@ -94,7 +94,7 @@ const POST_CONTENT = `<p>Running Google Ads without knowing what you're doing is
 
 <p>Phelan Lewis has managed millions of dollars in Google Ads spend across retail, professional services, healthcare, and manufacturing. He built the Google Ads curriculum at KnowHow Marketing Lab specifically for marketing teams at medium-sized businesses, not solo freelancers, not enterprise brands with dedicated agencies.</p>
 
-<p>The approach is practical and data-first. Every Tuesday, Lab members bring their real Google Ads accounts to a live session. Phelan looks at the data, explains what he sees, and gives specific recommendations. Members leave each session with a clear list of things to do.</p>
+<p>The approach is practical and data-first. Every Wednesday, Lab members bring their real Google Ads accounts to a live session. Phelan looks at the data, explains what he sees, and gives specific recommendations. Members leave each session with a clear list of things to do.</p>
 
 <p>If you want to understand what the coaching looks like before committing, start with the <a href="/courses/google-ads" style="color:#318599;text-decoration:underline;">Google Ads course</a> (included in The Lab, $29 CAD/mo, 14-day free trial). It covers the same foundations used in coaching sessions. You can also read <a href="/blog/the-ultimate-guide-to-google-ads-campaign-types" style="color:#318599;text-decoration:underline;">the complete guide to Google Ads campaign types</a> to get a sense of how Phelan explains complex topics.</p>
 
@@ -264,7 +264,7 @@ export default function PostGoogleAdsCoachingForMarketers() {
           {/* CTA */}
           <div className="mt-16 bg-gradient-to-br from-[#E98C28] to-[#d47d20] rounded-2xl p-8 text-white text-center">
             <h2 className="text-2xl font-bold mb-3">Ready to get coaching on your real Google Ads account?</h2>
-            <p className="text-white/80 mb-6">Join The Lab and bring your Google Ads account to a live session every Tuesday. Phelan will look at your campaigns, tell you what to fix, and explain exactly why.</p>
+            <p className="text-white/80 mb-6">Join The Lab and bring your Google Ads account to a live session every Wednesday. Phelan will look at your campaigns, tell you what to fix, and explain exactly why.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href="/pricing" className="inline-block bg-white text-[#E98C28] font-bold px-8 py-3 rounded-full hover:bg-slate-100 transition-colors">Join The Lab, $29 CAD/mo →</a>
               <a href="/courses/google-ads" className="inline-block bg-white/20 text-white font-bold px-8 py-3 rounded-full hover:bg-white/30 transition-colors">See the Google Ads course</a>
