@@ -19,7 +19,8 @@ const URL = `https://knowhowmarketinglab.com/blog/${SLUG}`;
 const IMG = '/blog/ga4-internal-traffic';
 const IMG_ABS = `https://knowhowmarketinglab.com${IMG}`;
 const TITLE = 'How to Exclude Your Own Visits from GA4 (Internal Traffic Filter, Step by Step)';
-const DESCRIPTION = 'Stop your own visits from counting in Google Analytics 4. A step-by-step guide with screenshots: find your IP address, define internal traffic, test the filter, then turn it on.';
+const META_TITLE = 'Exclude Your Own Visits from GA4 (Step by Step) | KnowHow';
+const DESCRIPTION = 'Stop your own visits counting in GA4. Find your IP address, define internal traffic, test the filter, then turn it on. Screenshots for every click.';
 
 const FAQS: { q: string; a: string }[] = [
   {
@@ -53,7 +54,11 @@ const FAQS: { q: string; a: string }[] = [
 ];
 
 const POST_CONTENT = `
+<p><strong>Short answer:</strong> in GA4, go to Admin, Data streams, your web stream, Configure tag settings, then Define internal traffic. Add each IP address your team uses, then click Submit. Next, set the Internal Traffic data filter to Testing, check it in Explore after 24 to 36 hours, and switch it to Active.</p>
+
 <p>You visit your own website a lot. So does your team. You check a page after you change it. You test the contact form. You show the site to someone on your phone. GA4 counts every one of those visits, so your numbers look bigger than they really are.</p>
+
+<p>We set this up for our clients and our own sites, and we still find it half done. On one account this month, a rule had been added but never submitted, so it did nothing for 5 days. That is why every step below has a screenshot and a check.</p>
 
 <p>Today you will tell GA4 which visits are yours, so they stop counting as customers. It takes about 10 minutes to set up, then a day or two of testing.</p>
 
@@ -200,18 +205,20 @@ export default function PostExcludeInternalTrafficGa4() {
   useEffect(() => {
     const schema = {
       "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": TITLE,
+      "@type": "BlogPosting",
+      "headline": "How to Exclude Your Own Visits from GA4",
       "description": DESCRIPTION,
       "author": [
         { "@type": "Person", "name": "Pip Seymour", "url": "https://knowhowmarketinglab.com/about" },
         { "@type": "Person", "name": "Phelan Lewis", "url": "https://knowhowmarketinglab.com/about" }
       ],
       "publisher": { "@type": "Organization", "name": "KnowHow Marketing Lab", "url": "https://knowhowmarketinglab.com" },
-      "datePublished": "2026-12-15",
-      "dateModified": "2026-12-15",
+      "datePublished": "2026-12-15T12:00:00-08:00",
+      "dateModified": "2026-12-15T12:00:00-08:00",
+      "inLanguage": "en-CA",
       "mainEntityOfPage": { "@type": "WebPage", "@id": URL },
-      "image": { "@type": "ImageObject", "url": `${IMG_ABS}/ga4-internal-traffic-hero.webp`, "width": 1200, "height": 630 },
+      "image": [`${IMG_ABS}/ga4-internal-traffic-hero-16x9.webp`, `${IMG_ABS}/ga4-internal-traffic-hero-4x3.webp`, `${IMG_ABS}/ga4-internal-traffic-hero-1x1.webp`],
+      "about": [{ "@type": "Thing", "name": "Google Analytics 4" }, { "@type": "Thing", "name": "Internal traffic filter" }],
       "articleSection": "GA4",
       "keywords": ["exclude internal traffic GA4", "GA4 internal traffic filter", "filter out internal traffic Google Analytics 4", "GA4 IP filter", "define internal traffic GA4"]
     };
@@ -242,12 +249,18 @@ export default function PostExcludeInternalTrafficGa4() {
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute('content', DESCRIPTION);
     for (const [sel, val] of [
+      ['meta[property="og:title"]', META_TITLE],
+      ['meta[property="og:description"]', DESCRIPTION],
+      ['meta[property="og:url"]', URL],
+      ['meta[property="og:type"]', 'article'],
+      ['meta[name="twitter:title"]', META_TITLE],
+      ['meta[name="twitter:description"]', DESCRIPTION],
       ['meta[property="og:image"]', `${IMG_ABS}/ga4-internal-traffic-hero.webp`],
       ['meta[name="twitter:image"]', `${IMG_ABS}/ga4-internal-traffic-hero.webp`],
       ['meta[property="og:image:alt"]', 'KnowHow Marketing Lab: Stop your own visits counting in GA4'],
       ['meta[name="twitter:image:alt"]', 'KnowHow Marketing Lab: Stop your own visits counting in GA4'],
     ] as const) { document.querySelector(sel)?.setAttribute('content', val); }
-    document.title = `${TITLE} | KnowHow Marketing Lab`;
+    document.title = META_TITLE;
     return () => { scripts.forEach(el => document.head.removeChild(el)); };
   }, []);
 

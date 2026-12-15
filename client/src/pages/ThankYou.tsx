@@ -155,7 +155,7 @@ export default function ThankYou() {
                   </svg>
                 </div>
                 <h3 className="font-bold text-white mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                  The Lab, $29 CAD/month
+                  The Lab, $29.99 CAD/month
                 </h3>
                 <p className="text-sm text-gray-300 mb-4 leading-relaxed" style={{ fontFamily: 'DM Sans, sans-serif' }}>
                   Go deeper with a live session every Wednesday, 12 to 1 pm Pacific, AI marketing lessons, and a private community group. Try it free for 14 days. No contracts. Cancel anytime.

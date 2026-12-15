@@ -257,7 +257,7 @@ export default function PostSEOAnalyticsCoachingForMarketers() {
             <h2 className="text-2xl font-bold mb-3">Ready to get coaching on your real website?</h2>
             <p className="text-white/80 mb-6">Join The Lab and bring your website, ads, and data to a live Q&amp;A session every Wednesday. Pip and Phelan will tell you exactly what to fix and why.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <a href="/pricing" className="inline-block bg-white text-[#318599] font-bold px-8 py-3 rounded-full hover:bg-slate-100 transition-colors">Join The Lab, $29 CAD/mo →</a>
+              <a href="/pricing" className="inline-block bg-white text-[#318599] font-bold px-8 py-3 rounded-full hover:bg-slate-100 transition-colors">Join The Lab, $29.99 CAD/mo →</a>
               <a href="/courses/seo" className="inline-block bg-white/20 text-white font-bold px-8 py-3 rounded-full hover:bg-white/30 transition-colors">Start the Free SEO Course</a>
             </div>
           </div>

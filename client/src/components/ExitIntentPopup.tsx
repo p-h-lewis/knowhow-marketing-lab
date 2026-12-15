@@ -144,7 +144,7 @@ export default function ExitIntentPopup() {
             </h2>
 
             <p className="text-gray-600 text-sm leading-relaxed mb-5">
-              Try The Lab free for 14 days, Wednesday sessions where Pip &amp; Phelan work through your real campaigns live. Then just <strong>$29 CAD/mo</strong>. Cancel anytime before day 14 and pay nothing.
+              Try The Lab free for 14 days, Wednesday sessions where Pip &amp; Phelan work through your real campaigns live. Then just <strong>$29.99 CAD/mo</strong>. Cancel anytime before day 14 and pay nothing.
             </p>
 
             {/* What you get */}
@@ -174,7 +174,7 @@ export default function ExitIntentPopup() {
             >
               Start Free 14-Day Trial →
             </a>
-            <p className="text-xs text-gray-400 text-center -mt-1 mb-3" style={{ fontFamily: 'DM Sans, sans-serif' }}>Then $29 CAD/mo · Cancel anytime</p>
+            <p className="text-xs text-gray-400 text-center -mt-1 mb-3" style={{ fontFamily: 'DM Sans, sans-serif' }}>Then $29.99 CAD/mo · Cancel anytime</p>
 
             {/* Secondary: Free SEO Course */}
             <a

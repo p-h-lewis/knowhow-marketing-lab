@@ -25,7 +25,7 @@ export default function HeroSection() {
             <div className="inline-flex items-center gap-2 bg-[#fef3e2] border border-[#f5c87a] rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 rounded-full bg-[#E98C28] animate-pulse flex-shrink-0" aria-hidden="true" />
               <span className="text-xs font-bold text-[#a05c0a]" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                14-day free trial · Then $29 CAD/mo · Cancel anytime
+                14-day free trial · Then $29.99 CAD/mo · Cancel anytime
               </span>
             </div>
 
@@ -90,7 +90,7 @@ export default function HeroSection() {
             {/* Social proof micro-stats */}
             <div className="flex flex-wrap gap-4 sm:gap-8">
               {[
-                { value: '$29 CAD/mo', label: 'The Lab, Monthly' },
+                { value: '$29.99 CAD/mo', label: 'The Lab, Monthly' },
                 { value: '30+', label: 'Years Combined Experience' },
                 { value: 'Wednesday', label: 'Live Lab Sessions' },
                 { value: 'Cancel', label: 'Anytime, No Contracts' },

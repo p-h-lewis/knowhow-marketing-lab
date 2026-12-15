@@ -200,7 +200,7 @@ export default function PostSeoCoachingForMarketingTeams() {
           <div className="bg-[#f0f9fb] border border-[#c8e8ef] rounded-2xl p-8 my-12 text-center">
             <p className="text-xs font-bold text-[#318599] uppercase tracking-widest mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>For Marketing Teams</p>
             <h3 className="text-2xl font-extrabold text-gray-900 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Bring your whole team to The Lab</h3>
-            <p className="text-gray-600 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>The Lab includes a live session every Wednesday, 12 to 1 pm Pacific, for $29 CAD/month after a 14-day free trial.</p>
+            <p className="text-gray-600 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>The Lab includes a live session every Wednesday, 12 to 1 pm Pacific, for $29.99 CAD/month after a 14-day free trial.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Link href="/pricing">
                 <button className="bg-[#E98C28] hover:bg-[#d47d20] text-white font-bold px-8 py-3 rounded-xl transition-colors" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>

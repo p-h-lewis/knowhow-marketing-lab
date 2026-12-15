@@ -108,7 +108,7 @@ const faqs = [
   },
   {
     q: 'Do I need a Google Ads agency or can I manage it myself?',
-    a: 'You can manage Google Ads yourself if you invest in learning the platform properly. KnowHow Marketing Lab offers a Google Ads course covering the fundamentals, included in The Lab ($29 CAD/month), which also has a live session every Wednesday, 12 to 1 pm Pacific, where Pip and Phelan work through your actual campaigns in real time. Many medium-sized businesses manage their own Google Ads successfully with the right training and tools. An agency makes sense when you have proven campaigns you want to scale aggressively, or when you do not have the time to manage the platform yourself.'
+    a: 'You can manage Google Ads yourself if you invest in learning the platform properly. KnowHow Marketing Lab offers a Google Ads course covering the fundamentals, included in The Lab ($29.99 CAD/month), which also has a live session every Wednesday, 12 to 1 pm Pacific, where Pip and Phelan work through your actual campaigns in real time. Many medium-sized businesses manage their own Google Ads successfully with the right training and tools. An agency makes sense when you have proven campaigns you want to scale aggressively, or when you do not have the time to manage the platform yourself.'
   },
   {
     q: 'What is the difference between Google Ads and SEO?',
@@ -451,7 +451,7 @@ export default function PostGoogleAdsFramework() {
             >
               Start Your Free 14-Day Trial →
             </a>
-            <p className="text-white/70 text-sm mt-3" style={{ fontFamily: 'DM Sans, sans-serif' }}>$29 CAD/month after trial · Cancel anytime</p>
+            <p className="text-white/70 text-sm mt-3" style={{ fontFamily: 'DM Sans, sans-serif' }}>$29.99 CAD/month after trial · Cancel anytime</p>
           </div>
 
         </article>

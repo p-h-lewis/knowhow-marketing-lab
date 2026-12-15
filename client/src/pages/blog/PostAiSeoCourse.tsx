@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: 'Is the KnowHow AI SEO course free?',
-    a: `Yes. ${FREE_COURSE_SUMMARY} For a live session every Wednesday and hands-on help with your real campaigns, The Lab membership is $29 CAD/month with a 14-day free trial.`
+    a: `Yes. ${FREE_COURSE_SUMMARY} For a live session every Wednesday and hands-on help with your real campaigns, The Lab membership is $29.99 CAD/month with a 14-day free trial.`
   },
   {
     q: 'How long does it take to learn AI SEO?',
@@ -44,7 +44,7 @@ const faqs = [
   },
   {
     q: 'How is KnowHow Marketing Lab different from other SEO courses?',
-    a: 'KnowHow Marketing Lab is built by Pip Seymour and Phelan Lewis, agency owners with 30+ years of combined hands-on experience managing real campaigns for medium-sized businesses. The training is practical and data-driven, not theoretical. The free course covers the foundations. The Lab community ($29 CAD/month) adds live weekly sessions where Pip and Phelan work through your actual website, ad account, or SEO audit in real time, not just pre-recorded videos.'
+    a: 'KnowHow Marketing Lab is built by Pip Seymour and Phelan Lewis, agency owners with 30+ years of combined hands-on experience managing real campaigns for medium-sized businesses. The training is practical and data-driven, not theoretical. The free course covers the foundations. The Lab community ($29.99 CAD/month) adds live weekly sessions where Pip and Phelan work through your actual website, ad account, or SEO audit in real time, not just pre-recorded videos.'
   }
 ];
 
@@ -513,7 +513,7 @@ export default function PostAiSeoCourse() {
             >
               Start Your Free 14-Day Trial →
             </a>
-            <p className="text-white/70 text-sm mt-3" style={{ fontFamily: 'DM Sans, sans-serif' }}>$29 CAD/month after trial · Cancel anytime</p>
+            <p className="text-white/70 text-sm mt-3" style={{ fontFamily: 'DM Sans, sans-serif' }}>$29.99 CAD/month after trial · Cancel anytime</p>
           </div>
 
         </article>

@@ -375,7 +375,7 @@ export default function About() {
               {[
                 { label: 'SEO Starter (Free)', href: '/courses/seo', desc: '5 days, no credit card' },
                 { label: 'Video Library', href: 'https://www.youtube.com/@KnowHowMarketingLab', desc: '60+ free lessons' },
-                { label: 'The Lab', href: '/pricing', desc: '$29 CAD/mo membership' },
+                { label: 'The Lab', href: '/pricing', desc: '$29.99 CAD/mo membership' },
                 { label: 'Free Resources', href: '/resources', desc: 'Official Google docs' },
               ].map(link => (
                 <a

@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: 'What is The Lab?',
-    a: 'The Lab is a paid membership at $29 CAD per month, hosted on the GoHighLevel platform. It is the next step after the free resources. Members get Wednesday Lab sessions (12 to 1 pm Pacific) where Pip and Phelan work through their real campaigns, ad accounts, and SEO issues live, hands-on help, not just Q&A. The first half of each session is teaching or a tip, then Q&A and live audits. Plus homework with fillable PDF worksheets, advanced courses on Google Ads and AI marketing, and access to a private community group.',
+    a: 'The Lab is a paid membership at $29.99 CAD per month, hosted on the GoHighLevel platform. It is the next step after the free resources. Members get Wednesday Lab sessions (12 to 1 pm Pacific) where Pip and Phelan work through their real campaigns, ad accounts, and SEO issues live, hands-on help, not just Q&A. The first half of each session is teaching or a tip, then Q&A and live audits. Plus homework with fillable PDF worksheets, advanced courses on Google Ads and AI marketing, and access to a private community group.',
   },
   {
     q: 'Who is this training for?',

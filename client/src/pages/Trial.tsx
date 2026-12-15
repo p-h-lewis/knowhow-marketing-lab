@@ -81,7 +81,7 @@ const faqs = [
   },
   {
     q: 'What is the price after the trial?',
-    a: '$29 CAD/month after the trial. No contracts. Cancel anytime.',
+    a: '$29.99 CAD/month after the trial. No contracts. Cancel anytime.',
   },
   {
     q: 'Who are Pip and Phelan?',
@@ -92,7 +92,7 @@ const faqs = [
 export default function Trial() {
   useSEO({
     title: "Start Your Free 14-Day Trial, The KnowHow Lab",
-    description: "Try The KnowHow Lab free for 14 days. Wednesday live sessions, full Google Ads & SEO courses, AI training, and a private community. Then $29 CAD/mo. Cancel anytime.",
+    description: "Try The KnowHow Lab free for 14 days. Wednesday live sessions, full Google Ads & SEO courses, AI training, and a private community. Then $29.99 CAD/mo. Cancel anytime.",
     canonical: "https://knowhowmarketinglab.com/trial",
     ogType: "website",
   });
@@ -196,7 +196,7 @@ export default function Trial() {
             </a>
 
             <p className="text-xs text-gray-400 mt-4">
-              14 days free · Then $29 CAD/mo · Cancel anytime in 60 seconds
+              14 days free · Then $29.99 CAD/mo · Cancel anytime in 60 seconds
             </p>
 
           </div>
@@ -412,7 +412,7 @@ export default function Trial() {
             </a>
 
             <p className="text-xs text-gray-400 mb-4">
-              14 days free · Then $29 CAD/mo · Cancel anytime in 60 seconds
+              14 days free · Then $29.99 CAD/mo · Cancel anytime in 60 seconds
             </p>
 
 

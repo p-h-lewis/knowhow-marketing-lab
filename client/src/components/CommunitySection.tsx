@@ -1,4 +1,4 @@
-// CommunitySection - The Lab ($29 CAD/mo, 14-day free trial, live Wednesdays 12 to 1 pm Pacific)
+// CommunitySection - The Lab ($29.99 CAD/mo, 14-day free trial, live Wednesdays 12 to 1 pm Pacific)
 
 const labPerks = [
   { icon: '🎯', title: 'Wednesday Lab Sessions, Members Only', desc: 'Every Wednesday 12 to 1 pm Pacific, Lab members bring their real campaigns, ad accounts, and SEO issues. Pip and Phelan work through them live, hands-on help, not just Q&A.' },
@@ -54,7 +54,7 @@ export default function CommunitySection() {
               </div>
             </div>
             <div className="flex items-baseline gap-2 mb-1">
-              <span className="text-3xl font-extrabold text-white" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>$29</span>
+              <span className="text-3xl font-extrabold text-white" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>$29.99</span>
               <span className="text-gray-300 font-medium">CAD/month</span>
             </div>
             <p className="text-xs text-[#318599] font-semibold mb-1" style={{ fontFamily: 'DM Sans, sans-serif' }}>
@@ -95,7 +95,7 @@ export default function CommunitySection() {
               Start Free 14-Day Trial →
             </a>
             <p className="text-xs text-gray-500 text-center mt-3" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-              14-day free trial · Then $29 CAD/mo · Cancel anytime
+              14-day free trial · Then $29.99 CAD/mo · Cancel anytime
             </p>
           </div>
         </div>

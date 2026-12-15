@@ -23,7 +23,7 @@ export const FREE_COURSE_DAYS = [
 
 /** Plain statement for places that compare the free course with The Lab. */
 export const FREE_COURSE_NOT_INCLUDED =
-  'Live sessions, site reviews and the full SEO course and class library are in The Lab ($29 CAD a month, 14-day free trial).';
+  'Live sessions, site reviews and the full SEO course and class library are in The Lab ($29.99 CAD a month, 14-day free trial).';
 
 /** Total video time, ISO 8601 duration for schema (about 72 minutes). */
 export const FREE_COURSE_WORKLOAD = 'PT72M';

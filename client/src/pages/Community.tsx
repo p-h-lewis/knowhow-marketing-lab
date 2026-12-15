@@ -123,7 +123,7 @@ const schedule = [
 const faqs = [
   {
     q: 'Is there really a free trial?',
-    a: 'Yes, when you sign up, you get 14 days completely free. You can attend a Wednesday Lab session, explore the course library, and see if it\'s right for you. If you cancel before day 14, you pay nothing. After the trial, billing starts at $29 CAD/month.',
+    a: 'Yes, when you sign up, you get 14 days completely free. You can attend a Wednesday Lab session, explore the course library, and see if it\'s right for you. If you cancel before day 14, you pay nothing. After the trial, billing starts at $29.99 CAD/month.',
   },
   {
     q: 'Who is The Lab for?',
@@ -178,7 +178,7 @@ const testimonials = [
   },
 ];
 
-function JoinButton({ label = 'Start Free Trial, $29 CAD/mo →', className = '' }: { label?: string; className?: string }) {
+function JoinButton({ label = 'Start Free Trial, $29.99 CAD/mo →', className = '' }: { label?: string; className?: string }) {
   return (
     <a
       href={GHL_URL}
@@ -201,14 +201,14 @@ const communitySchema = {
       "@id": "https://knowhowmarketinglab.com/community",
       "url": "https://knowhowmarketinglab.com/community",
       "name": "The KnowHow Lab, Marketing Community for Business Owners",
-      "description": "Join The Lab, weekly live Q&A, Google Ads & SEO training, AI tools, and a private community for $29 CAD/month.",
+      "description": "Join The Lab, weekly live Q&A, Google Ads & SEO training, AI tools, and a private community for $29.99 CAD/month.",
       "isPartOf": { "@id": "https://knowhowmarketinglab.com/#website" }
     },
     {
       "@type": "Service",
       "@id": "https://knowhowmarketinglab.com/community#service",
       "name": "The KnowHow Lab Membership",
-      "description": "A paid membership community ($29 CAD/month) for business owners and marketing teams. Includes Wednesday Lab sessions where members get hands-on help with their real campaigns, Google Ads and AI + SEO courses, fillable worksheets, and a private community group.",
+      "description": "A paid membership community ($29.99 CAD/month) for business owners and marketing teams. Includes Wednesday Lab sessions where members get hands-on help with their real campaigns, Google Ads and AI + SEO courses, fillable worksheets, and a private community group.",
       "provider": {
         "@type": "Organization",
         "name": "KnowHow Marketing Lab",
@@ -216,11 +216,11 @@ const communitySchema = {
       },
       "offers": {
         "@type": "Offer",
-        "price": "29",
+        "price": "29.99",
         "priceCurrency": "CAD",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
-          "price": "29",
+          "price": "29.99",
           "priceCurrency": "CAD",
           "unitText": "MONTH"
         },
@@ -235,17 +235,17 @@ const communitySchema = {
         {
           "@type": "Question",
           "name": "What is The KnowHow Lab?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The KnowHow Lab is a paid membership community ($29 CAD/month) for business owners and marketing teams who want to go deeper than free content. It includes Wednesday Lab sessions (12 to 1 pm Pacific) where Pip and Phelan work through members' real campaigns live, Google Ads and AI + SEO courses, fillable worksheets, and a private community group." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The KnowHow Lab is a paid membership community ($29.99 CAD/month) for business owners and marketing teams who want to go deeper than free content. It includes Wednesday Lab sessions (12 to 1 pm Pacific) where Pip and Phelan work through members' real campaigns live, Google Ads and AI + SEO courses, fillable worksheets, and a private community group." }
         },
         {
           "@type": "Question",
           "name": "Is there a free trial for The KnowHow Lab?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The KnowHow Lab includes a 14-day free trial. You can join, attend a Wednesday Lab session, explore the course library, and see if it's right for you. If you cancel before day 14, you pay nothing. After the trial, billing starts at $29 CAD/month." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The KnowHow Lab includes a 14-day free trial. You can join, attend a Wednesday Lab session, explore the course library, and see if it's right for you. If you cancel before day 14, you pay nothing. After the trial, billing starts at $29.99 CAD/month." }
         },
         {
           "@type": "Question",
           "name": "How much does The Lab cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The Lab is $29 CAD per month after the 14-day free trial. You can cancel anytime." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The Lab is $29.99 CAD per month after the 14-day free trial. You can cancel anytime." }
         }
       ]
     }
@@ -264,10 +264,10 @@ export default function Community() {
 
   useSEO({
     title: 'The Lab, Live Marketing Training Every Wednesday | KnowHow Marketing Lab',
-    description: 'Live Google Ads and SEO training every Wednesday. Pip & Phelan work through your real campaigns live. Plus AI tools and a private community. Try free for 14 days, $29 CAD/month after.',
+    description: 'Live Google Ads and SEO training every Wednesday. Pip & Phelan work through your real campaigns live. Plus AI tools and a private community. Try free for 14 days, $29.99 CAD/month after.',
     canonical: 'https://knowhowmarketinglab.com/community',
     ogTitle: 'The KnowHow Lab, Join Our Marketing Community',
-    ogDescription: 'Wednesday Lab sessions, hands-on help with your real campaigns. Plus Google Ads & SEO training, AI tools, and a private community for $29 CAD/month.',
+    ogDescription: 'Wednesday Lab sessions, hands-on help with your real campaigns. Plus Google Ads & SEO training, AI tools, and a private community for $29.99 CAD/month.',
     ogType: 'website',
   });
 
@@ -281,7 +281,7 @@ export default function Community() {
         <div className="fixed bottom-0 left-0 right-0 z-40 bg-[#0f2236] border-t border-[#E98C28]/40 shadow-2xl" role="complementary" aria-label="Join The Lab sticky call to action">
           <div className="container py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
             <div>
-              <p className="text-sm font-bold text-white" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Try The Lab Free for 14 Days · Then $29 CAD/mo · Cancel anytime</p>
+              <p className="text-sm font-bold text-white" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Try The Lab Free for 14 Days · Then $29.99 CAD/mo · Cancel anytime</p>
               <p className="text-xs text-gray-400 hidden sm:block" style={{ fontFamily: 'DM Sans, sans-serif' }}>Wednesday live sessions · Full Google Ads &amp; SEO courses · Private community</p>
             </div>
             <a href={GHL_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#E98C28] hover:bg-[#D47D1E] text-white font-bold rounded-xl py-2.5 px-6 text-sm transition-all duration-200 whitespace-nowrap flex-shrink-0" style={{ fontFamily: 'Space Grotesk, sans-serif' }} aria-label="Start your 14-day free trial of The KnowHow Lab">
@@ -315,7 +315,7 @@ export default function Community() {
                 <span className="text-[#E98C28]">real results</span>
               </h1>
               <p className="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-                Weekly live sessions where Pip &amp; Phelan work through your real Google Ads campaigns, SEO, website audits, and AI tools live, hands-on, not just Q&amp;A. 30+ years of combined agency experience. $29 CAD/mo.
+                Weekly live sessions where Pip &amp; Phelan work through your real Google Ads campaigns, SEO, website audits, and AI tools live, hands-on, not just Q&amp;A. 30+ years of combined agency experience. $29.99 CAD/mo.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <JoinButton label="Start 14-Day Free Trial →" />
@@ -324,7 +324,7 @@ export default function Community() {
                 </a>
               </div>
               <p className="text-xs text-gray-500 mt-5" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-                14-day free trial · Then $29 CAD/mo · Cancel anytime · No contracts
+                14-day free trial · Then $29.99 CAD/mo · Cancel anytime · No contracts
               </p>
             </div>
           </div>
@@ -337,7 +337,7 @@ export default function Community() {
               <span>✓ 14-day free trial, no risk</span>
               <span>✓ Wednesday Lab sessions, hands-on with your real campaigns</span>
               <span>✓ 30+ years of combined agency experience</span>
-              <span>✓ Cancel anytime · $29 CAD/mo after trial</span>
+              <span>✓ Cancel anytime · $29.99 CAD/mo after trial</span>
             </div>
           </div>
         </div>
@@ -528,11 +528,11 @@ export default function Community() {
                 <span className="text-4xl font-extrabold text-[#318599] line-through opacity-50" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>$0</span>
                 <span className="text-gray-400 font-medium text-base line-through opacity-50">first 14 days</span>
                 <span className="text-gray-400 mx-2">→</span>
-                <span className="text-6xl font-extrabold text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>$29</span>
+                <span className="text-6xl font-extrabold text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>$29.99</span>
                 <span className="text-gray-500 font-medium text-lg">CAD/month</span>
               </div>
               <p className="text-sm text-gray-400 mb-6" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-                Try it free for 14 days. Then $29 CAD/mo. Cancel anytime.
+                Try it free for 14 days. Then $29.99 CAD/mo. Cancel anytime.
               </p>
               <ul className="space-y-3 mb-8 text-left">
                 {[
@@ -554,7 +554,7 @@ export default function Community() {
               </ul>
               <JoinButton label="Start My Free 14-Day Trial →" className="w-full text-lg py-5" />
               <p className="text-xs text-gray-400 mt-4" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-                14-day free trial · Then $29 CAD/mo · Secure checkout · Cancel anytime
+                14-day free trial · Then $29.99 CAD/mo · Secure checkout · Cancel anytime
               </p>
             </div>
           </div>
@@ -630,7 +630,7 @@ export default function Community() {
 
             <div className="mt-10 text-center">
               <JoinButton label="Start My Free 14-Day Trial →" />
-              <p className="text-xs text-gray-400 mt-3" style={{ fontFamily: 'DM Sans, sans-serif' }}>14-day free trial · Then $29 CAD/mo · No contracts · Cancel anytime</p>
+              <p className="text-xs text-gray-400 mt-3" style={{ fontFamily: 'DM Sans, sans-serif' }}>14-day free trial · Then $29.99 CAD/mo · No contracts · Cancel anytime</p>
             </div>
           </div>
         </section>
@@ -718,7 +718,7 @@ export default function Community() {
                     <p className="text-xs text-gray-400" style={{ fontFamily: 'DM Sans, sans-serif' }}>Paid community on GoHighLevel</p>
                   </div>
                 </div>
-                <div className="text-2xl font-extrabold text-white mb-1" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>$29<span className="text-base font-normal text-gray-400"> CAD/mo</span></div>
+                <div className="text-2xl font-extrabold text-white mb-1" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>$29.99<span className="text-base font-normal text-gray-400"> CAD/mo</span></div>
                 <p className="text-xs text-gray-400 mb-5" style={{ fontFamily: 'DM Sans, sans-serif' }}>No contracts · Cancel anytime</p>
                 <ul className="space-y-3 mb-6">
                   {[
@@ -748,7 +748,7 @@ export default function Community() {
                   style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                   aria-label="Start your 14-day free trial of The KnowHow Lab"
                 >
-                  Start Free Trial, $29 CAD/mo →
+                  Start Free Trial, $29.99 CAD/mo →
                 </a>
               </div>
             </div>
@@ -815,7 +815,7 @@ export default function Community() {
               Start My Free 14-Day Trial →
             </a>
             <p className="text-white/70 text-xs mt-4" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-              14-day free trial · Then $29 CAD/mo · Secure checkout · Cancel anytime
+              14-day free trial · Then $29.99 CAD/mo · Secure checkout · Cancel anytime
             </p>
           </div>
         </section>

@@ -63,7 +63,7 @@ export default function Pricing() {
   }, []);
   useSEO({
     title: "Live Coaching for Marketers, SEO, Google Ads & Analytics | KnowHow Marketing Lab",
-    description: "Join The Lab for $29 CAD/month, one live session every Wednesday, 12 to 1 pm Pacific, on your real website and ads, plus the AI SEO and Google Ads courses, and a private community.",
+    description: "Join The Lab for $29.99 CAD/month, one live session every Wednesday, 12 to 1 pm Pacific, on your real website and ads, plus the AI SEO and Google Ads courses, and a private community.",
     canonical: "https://knowhowmarketinglab.com/pricing",
     ogType: "website",
   });
@@ -78,7 +78,7 @@ export default function Pricing() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             "name": "KnowHow Marketing Lab Pricing: Free vs The Lab",
-            "description": "Compare KnowHow Marketing Lab's free AI + SEO course with The Lab membership ($29 CAD/month). See exactly what is included in each plan.",
+            "description": "Compare KnowHow Marketing Lab's free AI + SEO course with The Lab membership ($29.99 CAD/month). See exactly what is included in each plan.",
             "url": "https://knowhowmarketinglab.com/pricing",
             "breadcrumb": {
               "@type": "BreadcrumbList",
@@ -99,7 +99,7 @@ export default function Pricing() {
               {
                 "@type": "Offer",
                 "name": "The Lab Membership",
-                "price": "29",
+                "price": "29.99",
                 "priceCurrency": "CAD",
                 "description": "Monthly membership with one live session every Wednesday, 12 to 1 pm Pacific (teaching or a tip, then Q&A and live audits), the Google Ads and AI marketing courses, a private community, and session replays.",
                 "url": LAB_TRIAL_URL
@@ -133,7 +133,7 @@ export default function Pricing() {
         >
           <div className="container py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
             <div>
-              <p className="text-sm font-bold text-white" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Try The Lab Free for 14 Days · Then $29 CAD/mo · Cancel anytime</p>
+              <p className="text-sm font-bold text-white" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Try The Lab Free for 14 Days · Then $29.99 CAD/mo · Cancel anytime</p>
               <p className="text-xs text-gray-400 hidden sm:block" style={{ fontFamily: 'DM Sans, sans-serif' }}>Wednesday live sessions · Full Google Ads &amp; SEO courses · Private community</p>
             </div>
               <a
@@ -156,7 +156,7 @@ export default function Pricing() {
         <section className="pt-28 pb-12 bg-gray-50" aria-labelledby="pricing-heading">
           <div className="container text-center max-w-2xl">
             <span className="text-xs font-bold text-[#E98C28] uppercase tracking-widest" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              14-Day Free Trial · Then $29 CAD/mo
+              14-Day Free Trial · Then $29.99 CAD/mo
             </span>
             <h1
               id="pricing-heading"
@@ -183,7 +183,7 @@ export default function Pricing() {
               >
                 Start Free 14-Day Trial →
               </a>
-              <p className="text-xs text-gray-400 mt-2" style={{ fontFamily: 'DM Sans, sans-serif' }}>14-day free trial · Then $29 CAD/mo · No contracts · Cancel anytime</p>
+              <p className="text-xs text-gray-400 mt-2" style={{ fontFamily: 'DM Sans, sans-serif' }}>14-day free trial · Then $29.99 CAD/mo · No contracts · Cancel anytime</p>
             </div>
           </div>
         </section>
@@ -196,7 +196,7 @@ export default function Pricing() {
               <h2 id="value-stack-heading" className="text-3xl font-extrabold text-white mt-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 What You Get Each Month
               </h2>
-              <p className="text-gray-400 mt-2 text-base" style={{ fontFamily: 'DM Sans, sans-serif' }}>$29 CAD a month after your 14-day free trial.</p>
+              <p className="text-gray-400 mt-2 text-base" style={{ fontFamily: 'DM Sans, sans-serif' }}>$29.99 CAD a month after your 14-day free trial.</p>
             </div>
             <div className="space-y-3">
               {[
@@ -220,7 +220,7 @@ export default function Pricing() {
               ))}
             </div>
             <div className="mt-8 rounded-2xl bg-[#E98C28] p-6 text-center">
-              <p className="text-white font-extrabold text-2xl" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>All of this for $29 CAD/month.</p>
+              <p className="text-white font-extrabold text-2xl" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>All of this for $29.99 CAD/month.</p>
               <p className="text-white/80 text-sm mt-1" style={{ fontFamily: 'DM Sans, sans-serif' }}>No contracts. Cancel anytime.</p>
               <a
                 href={LAB_TRIAL_URL}
@@ -303,12 +303,12 @@ export default function Pricing() {
                     The Lab
                   </h2>
                   <div className="flex items-baseline gap-2 mt-3">
-                    <span className="text-5xl font-extrabold text-white" style={{ fontFamily: 'Space Grotesk, sans-serif' }} itemProp="price">$29</span>
+                    <span className="text-5xl font-extrabold text-white" style={{ fontFamily: 'Space Grotesk, sans-serif' }} itemProp="price">$29.99</span>
                     <span className="text-gray-400 font-medium" style={{ fontFamily: 'DM Sans, sans-serif' }}>CAD/month</span>
                   </div>
                   <p className="text-xs text-[#318599] font-semibold mt-2" style={{ fontFamily: 'DM Sans, sans-serif' }}>14-day free trial included</p>
                   <p className="text-sm text-gray-400 mt-1" style={{ fontFamily: 'DM Sans, sans-serif' }} itemProp="description">
-                    Try free for 14 days. Then $29 CAD/mo. Cancel anytime.
+                    Try free for 14 days. Then $29.99 CAD/mo. Cancel anytime.
                   </p>
                 </div>
 
@@ -334,7 +334,7 @@ export default function Pricing() {
                   Start Free 14-Day Trial →
                 </a>
                 <p className="text-xs text-gray-400 text-center mt-3" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-                  14-day free trial · Then $29 CAD/mo · Secure checkout
+                  14-day free trial · Then $29.99 CAD/mo · Secure checkout
                 </p>
                 <p className="text-xs text-[#E98C28] font-semibold text-center mt-1" style={{ fontFamily: 'DM Sans, sans-serif' }}>
                   No contracts. Cancel anytime.
