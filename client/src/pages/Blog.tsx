@@ -205,6 +205,20 @@ const blogPosts = [
   },
   //  CLUSTER POSTS (supporting the pillar) 
   {
+    slug: 'add-user-google-search-console',
+    title: 'How to Add a User to Google Search Console (Owner, Full or Restricted?)',
+    excerpt: 'Who should be an Owner, who should be Full, and why Search Console sometimes will only let you pick Owner. Plain steps from Google\'s help pages, built from a real question an office manager asked us.',
+    category: 'SEO',
+    author: 'Pip Seymour',
+    date: 'December 18, 2026',
+    dateISO: '2026-12-18',
+    readTime: '7 min read',
+    isPillar: false,
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80',
+    imageAlt: 'Google Search Console users and permissions',
+    externalUrl: null,
+  },
+  {
     slug: 'exclude-internal-traffic-ga4',
     title: 'How to Exclude Your Own Visits from GA4 (Internal Traffic Filter, Step by Step)',
     excerpt: 'Your own visits make your GA4 numbers look bigger than they are. Find your IP address, tell GA4 which visits are yours, test the filter, then turn it on. A screenshot for every click.',

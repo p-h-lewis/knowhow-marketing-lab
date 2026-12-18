@@ -84,6 +84,7 @@ YouTube Channel (Seymour Digital Media): https://www.youtube.com/@seymourdigital
 - GA4 Explained for Business Owners: https://knowhowmarketinglab.com/blog/ga4-explained-for-business-owners
 - How to Exclude Your Own Visits from GA4 (internal traffic filter): https://knowhowmarketinglab.com/blog/exclude-internal-traffic-ga4
 - How to Set Up Google Search Console: https://knowhowmarketinglab.com/blog/how-to-set-up-google-search-console
+- How to Add a User to Google Search Console (Owner vs Full vs Restricted): https://knowhowmarketinglab.com/blog/add-user-google-search-console
 - Keyword Research Using Keyword Clusters: https://knowhowmarketinglab.com/blog/keyword-research-keyword-clusters
 - URL Redirects: Everything You Need to Know for SEO: https://knowhowmarketinglab.com/blog/url-redirects-everything-you-need-to-know-for-seo
 
