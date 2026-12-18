@@ -207,7 +207,7 @@ const blogPosts = [
   {
     slug: 'add-user-google-search-console',
     title: 'How to Add a User to Google Search Console (Owner, Full or Restricted?)',
-    excerpt: 'Who should be an Owner, who should be Full, and why Search Console sometimes will only let you pick Owner. Plain steps from Google\'s help pages, built from a real question an office manager asked us.',
+    excerpt: 'Who should be an Owner, who should be Full, why your agency needs Owner, and why Search Console sometimes will only let you pick Owner. Plain steps from Google\'s help pages, built from a real question an office manager asked us.',
     category: 'SEO',
     author: 'Pip Seymour',
     date: 'December 18, 2026',

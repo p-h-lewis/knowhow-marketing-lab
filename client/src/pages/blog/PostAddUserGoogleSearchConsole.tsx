@@ -19,7 +19,7 @@ const SLUG = 'add-user-google-search-console';
 const URL = `https://knowhowmarketinglab.com/blog/${SLUG}`;
 const TITLE = 'How to Add a User to Google Search Console (Owner, Full or Restricted?)';
 const META_TITLE = 'Add a User to Google Search Console: Owner vs Full | KnowHow';
-const DESCRIPTION = 'Add your marketing person to Google Search Console the right way. What Owner, Full and Restricted mean, which one to give, and why some jobs need an Owner.';
+const DESCRIPTION = 'Add your marketing agency to Google Search Console the right way. What Owner, Full and Restricted mean, which to give, and why agencies need Owner.';
 
 const HELP_USERS = 'https://support.google.com/webmasters/answer/7687615';
 const HELP_VERIFY = 'https://support.google.com/webmasters/answer/9008080';
@@ -45,7 +45,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: 'Does my marketing agency need Owner access?',
-    a: 'Our recommendation: Full user for day-to-day work. Some jobs need an Owner, like linking Search Console to Google Analytics, approving links to other Google tools, and adding users. For those, an Owner on your team can do the step, or give Owner access for that job and take it back after.',
+    a: 'Our recommendation: yes, while you work together. Google only lets an Owner link Search Console to Google Analytics, approve links to other Google tools and add or remove people. Your agency\'s reporting and audit tools also sign in with their own email. You stay a verified owner the whole time, and you remove them and their tokens when the work ends.',
   },
   {
     q: 'What does a Restricted user see?',
@@ -58,9 +58,9 @@ const FAQS: { q: string; a: string }[] = [
 ];
 
 const POST_CONTENT = `
-<p><strong>Short answer:</strong> in Search Console, open your property, click <strong>Settings</strong>, then <strong>Users and permissions</strong>, then <strong>Add user</strong>. Type their Google email, pick <strong>Full</strong> or <strong>Restricted</strong>, and click <strong>Add</strong>. Only an Owner can do this. Most marketing people need Full access. A few jobs, like linking Search Console to GA4, need an Owner.</p>
+<p><strong>Short answer:</strong> in Search Console, open your property, click <strong>Settings</strong>, then <strong>Users and permissions</strong>, then <strong>Add user</strong>. Type their Google email, pick the level, and click <strong>Add</strong>. Only an Owner can do this. Your marketing agency needs <strong>Owner</strong> while you work together, because linking Search Console to GA4 and managing users are Owner-only jobs. Full or Restricted suits people who only need to look.</p>
 
-<p>This week an office manager asked us a great question. She had moved our access from Owner down to Full, which is good practice. Then Search Console would only let her add us back as an Owner, and her business keeps marketing people at Full. So which is right, and why was it stuck?</p>
+<p>This week an office manager asked us a great question. She had removed our Owner access, planning to add us back as a Full user. Then Search Console would only let her add us back as an Owner. So which level is right for an agency, and why was it stuck?</p>
 
 <p>If you look after your business's Google accounts, this post is for you. You will learn what each access level means, which one to give your marketing person, and how to fix the "Owner only" problem.</p>
 
@@ -79,8 +79,8 @@ const POST_CONTENT = `
 <table>
 <thead><tr><th>Level</th><th>What they can do</th><th>Who it suits (our view)</th></tr></thead>
 <tbody>
-<tr><td><strong>Owner</strong></td><td>Full control. Adds and removes users, changes settings, sees all data and uses all tools.</td><td>You, and anyone who runs the business.</td></tr>
-<tr><td><strong>Full user</strong></td><td>Sees all data and can take some actions. Cannot add or remove users.</td><td>Your marketing person or agency.</td></tr>
+<tr><td><strong>Owner</strong></td><td>Full control. Adds and removes users, changes settings, sees all data and uses all tools.</td><td>You, and your marketing agency while you work together.</td></tr>
+<tr><td><strong>Full user</strong></td><td>Sees all data and can take some actions. Cannot add or remove users.</td><td>Someone who needs to see everything but not change users or links.</td></tr>
 <tr><td><strong>Restricted user</strong></td><td>Can view most data.</td><td>Someone who only needs to look.</td></tr>
 <tr><td><strong>Associate</strong></td><td>A linked account or tool that can do certain tasks for the site. It cannot open your Search Console.</td><td>Set up when you link tools, not added by hand.</td></tr>
 </tbody>
@@ -126,7 +126,7 @@ const POST_CONTENT = `
 <li>Click the property list at the top left and look for every version of your website.</li>
 <li>Open each one and check <strong>Settings</strong>, <strong>Users and permissions</strong>.</li>
 <li>Where they are a verified owner, remove them (see the next section).</li>
-<li>Then add them back where you want, as <strong>Full</strong>.</li>
+<li>Then add them back at the level you want. If it is your agency, Owner is what they need (see below).</li>
 </ol>
 <p>Still stuck? Take a screenshot of the message and the property name, and bring it to <a href="/community">The Lab</a>. We'll look at it with you.</p>
 
@@ -141,18 +141,15 @@ const POST_CONTENT = `
 <p><strong>Be careful:</strong> Google warns the same token can also prove ownership for other Google tools. Check before you delete anything from your website, or ask your web person.</p>
 
 <h2 id="which">Which access does your marketing person need, and why?</h2>
-<p>Our recommendation, from setting this up for our clients:</p>
+<p>Our recommendation, from setting this up for our clients: <strong>give your agency Owner access while you work together.</strong> Here is why.</p>
 <ul>
-<li><strong>Day to day: Full.</strong> Reading reports, checking pages and looking for problems.</li>
-<li><strong>For linking jobs: an Owner.</strong> Google says you must be a Search Console <strong>owner</strong>, with Editor access in Google Analytics, to link the two (<a href="${HELP_ASSOC}" target="_blank" rel="noopener noreferrer">Search Console Help: Associations</a>, <a href="${HELP_GA_LINK}" target="_blank" rel="noopener noreferrer">Analytics Help: Connect Search Console</a>). Requests to link other Google tools also go to Owners to approve.</li>
-<li><strong>Adding or removing people: an Owner.</strong> Only Owners can do this.</li>
+<li><strong>Linking your tools.</strong> Google says you must be a Search Console <strong>owner</strong>, with Editor access in Google Analytics, to link the two (<a href="${HELP_ASSOC}" target="_blank" rel="noopener noreferrer">Search Console Help: Associations</a>, <a href="${HELP_GA_LINK}" target="_blank" rel="noopener noreferrer">Analytics Help: Connect Search Console</a>). Requests to link other Google tools also go to Owners to approve.</li>
+<li><strong>Adding and removing people.</strong> Only Owners can do this, so a Full user can't tidy up old access for you.</li>
+<li><strong>Their tools sign in as them.</strong> Reporting dashboards and audit tools connect to Search Console with your marketing person's own email. If their access drops, those reports stop.</li>
+<li><strong>Fixes don't wait.</strong> Search Console changes often. With Owner access, your agency can act the same day instead of booking a call to walk you through it.</li>
 </ul>
-<p>So you have two good choices:</p>
-<ol>
-<li><strong>Keep them at Full</strong>, and an Owner on your team does the linking step when it comes up. It takes a few minutes, and your marketing person can walk you through it on a call.</li>
-<li><strong>Give Owner for the job</strong>, then move them back to Full after. If you do, write the date down, and check for their tokens when you remove them.</li>
-</ol>
-<p>Either way works. The thing that matters is that <strong>you</strong> stay a verified owner, and you know who else is on the list.</p>
+<p>A Full or Restricted user is great for people who only need to look: a bookkeeper, a business partner, a new team member.</p>
+<p>Giving Owner does not hand over your website. <strong>You</strong> stay a verified owner, you can see everyone on the list, and you can remove anyone at any time. When the work ends, remove your agency and their tokens (the steps above). Put both in your agreement: Owner while you work together, removed when you stop.</p>
 
 <h2 id="habit">A 5-minute habit</h2>
 <p>Every few months, open <strong>Users and permissions</strong> and ask: do I know every name on this list, and does each one still need it? Google suggests the same: give people only the access they need, and take it away when they stop working on the site (<a href="https://developers.google.com/search/blog/2023/02/search-console-user-permissions-update" target="_blank" rel="noopener noreferrer">Google Search Central Blog, Feb 2023</a>).</p>
@@ -264,7 +261,7 @@ export default function PostAddUserGoogleSearchConsole() {
           </h1>
 
           <p className="text-lg text-gray-600 mb-6 leading-relaxed" style={{ fontFamily: 'DM Sans, sans-serif' }}>
-            Who should be an Owner, who should be Full, and why Search Console sometimes will only let you pick Owner. Plain steps, straight from Google's help pages.
+            Who should be an Owner, who should be Full, why your agency needs Owner, and why Search Console sometimes will only let you pick Owner. Plain steps, straight from Google's help pages.
           </p>
 
           <div className="flex items-center gap-3 mb-8 pb-8 border-b border-gray-100">
