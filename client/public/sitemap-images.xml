@@ -144,6 +144,29 @@
 
   <!-- Blog: Exclude internal traffic in GA4 -->
   <url>
+    <loc>https://knowhowmarketinglab.com/blog/add-user-google-search-console</loc>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/gsc-add-user/gsc-add-user-hero.webp</image:loc>
+      <image:title>Owner, Full or Restricted? Adding a user to Google Search Console</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/gsc-add-user/gsc-users-step-1-users-and-permissions.webp</image:loc>
+      <image:title>Search Console Users and permissions page</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/gsc-add-user/gsc-users-step-2-add-user-permission.webp</image:loc>
+      <image:title>Search Console Add user permission menu</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/gsc-add-user/gsc-users-step-3-change-permissions-greyed.webp</image:loc>
+      <image:title>Search Console Change permissions greyed out</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://knowhowmarketinglab.com/blog/gsc-add-user/gsc-users-step-4-verification-methods.webp</image:loc>
+      <image:title>Search Console Ownership verification details</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://knowhowmarketinglab.com/blog/exclude-internal-traffic-ga4</loc>
     <image:image>
       <image:loc>https://knowhowmarketinglab.com/blog/ga4-internal-traffic/ga4-internal-traffic-step-1-data-streams.webp</image:loc>

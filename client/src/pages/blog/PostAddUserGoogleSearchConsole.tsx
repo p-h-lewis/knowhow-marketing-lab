@@ -4,7 +4,7 @@
 // Internal links: /blog/how-to-set-up-google-search-console, /blog/ga4-set-up-guide, /blog/exclude-internal-traffic-ga4, /courses/seo, /community
 // External links: Google Search Console Help and Google Analytics Help only (read 18 Dec 2026)
 // Built from a real question an office manager asked us in December 2026 (no client named)
-// Images: none yet. Screenshots and a header image still to add before publishing.
+// Images: hero (HTML-built, KnowHow fonts and K mark) and 4 screenshots from KnowHow's own Search Console, taken 29 Dec 2026
 // FAQ schema matches the visible FAQ section on this page only (kernel hard rule 21)
 // Author: Pip Seymour & Phelan Lewis
 
@@ -21,6 +21,8 @@ const TITLE = 'How to Add a User to Google Search Console (Owner, Full or Restri
 const META_TITLE = 'Add a User to Google Search Console: Owner vs Full | KnowHow';
 const DESCRIPTION = 'Add your marketing agency to Google Search Console the right way. What Owner, Full and Restricted mean, which to give, and why agencies need Owner.';
 
+const IMG = '/blog/gsc-add-user';
+const IMG_ABS = `https://knowhowmarketinglab.com${IMG}`;
 const HELP_USERS = 'https://support.google.com/webmasters/answer/7687615';
 const HELP_VERIFY = 'https://support.google.com/webmasters/answer/9008080';
 const HELP_ASSOC = 'https://support.google.com/webmasters/answer/9419894';
@@ -101,6 +103,7 @@ const POST_CONTENT = `
 
 <h2 id="add">How to add a user, step by step</h2>
 <p>You need to be an Owner to do this.</p>
+<figure><img src="${IMG}/gsc-users-step-1-users-and-permissions.webp" alt="Search Console Users and permissions page with the Add user button and Unused ownership tokens boxed in orange" width="1400" height="702" loading="lazy" decoding="async" /><figcaption>The Users and permissions page. Add user is on the left. Unused ownership tokens is on the right.</figcaption></figure>
 <ol>
 <li>Open <a href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer">Google Search Console</a> and pick your website from the list at the top left.</li>
 <li>Click <strong>Settings</strong> (bottom of the left menu).</li>
@@ -110,6 +113,7 @@ const POST_CONTENT = `
 <li>Pick <strong>Full</strong> or <strong>Restricted</strong> (or Owner if you mean it).</li>
 <li>Click <strong>Add</strong>.</li>
 </ol>
+<figure><img src="${IMG}/gsc-users-step-2-add-user-permission.webp" alt="Search Console Add user box with the Permission menu open showing Owner, Full and Restricted" width="1200" height="612" loading="lazy" decoding="async" /><figcaption>The Permission menu. Full is picked for you unless you change it.</figcaption></figure>
 <p>Steps from <a href="${HELP_USERS}" target="_blank" rel="noopener noreferrer">Managing owners, users, and permissions</a>, read 18 December 2026.</p>
 
 <div style="background:#e8f4f7;border-left:6px solid #318599;border-radius:12px;padding:18px 22px;margin:24px 0">
@@ -121,6 +125,7 @@ const POST_CONTENT = `
 <li>On <strong>Users and permissions</strong>, click the three dots next to the person.</li>
 <li>Click <strong>Change permissions</strong>, pick the new level and save.</li>
 </ol>
+<figure><img src="${IMG}/gsc-users-step-3-change-permissions-greyed.webp" alt="Search Console three-dot menu for a user with Change permissions greyed out and boxed in orange" width="1400" height="315" loading="lazy" decoding="async" /><figcaption>Greyed out means you can't change this person here. On our own account it's greyed out because you can't change your own permission.</figcaption></figure>
 <p><strong>No Change permissions option?</strong> Then that person is a <strong>verified owner</strong>. Google says verified owners can be removed, but not moved down to Full (<a href="${HELP_USERS}" target="_blank" rel="noopener noreferrer">source</a>). Remove them first, along with every token (see below), then add them back at the level you want.</p>
 
 <h2 id="owner-only">Fix: "This user may only be added as Owner"</h2>
@@ -131,7 +136,7 @@ const POST_CONTENT = `
 <li>The message means <strong>the person already owns a parent property</strong>, and adding them as Full or Restricted would be a demotion, which isn't allowed (<a href="${HELP_USERS}" target="_blank" rel="noopener noreferrer">source</a>).</li>
 <li>Verified owners <strong>can be removed but not downgraded</strong>.</li>
 <li>When you remove a verified owner, <strong>their tokens stay behind</strong>, and unless those tokens are deleted they can verify again.</li>
-<li>If someone verified through Google Analytics or Tag Manager, the way to switch that off for good is to change the Analytics or Tag Manager account the site uses, or take away that person's <strong>edit, Publish or Admin</strong> rights in it.</li>
+<li>Some people verify through Google Analytics or Tag Manager. To switch that off for good, take away their <strong>edit, Publish or Admin</strong> rights there, or change the account your site uses.</li>
 </ul>
 
 <h3 id="our-read">What we think was happening</h3>
@@ -163,10 +168,11 @@ const POST_CONTENT = `
 <p>Removing an owner on the screen is only half the job. Google says a removed owner can come back on their own as long as their token is still on your website (<a href="${HELP_USERS}" target="_blank" rel="noopener noreferrer">source</a>). Owners get an email when that happens.</p>
 <ol>
 <li>On <strong>Users and permissions</strong>, click the three dots next to the person and remove them.</li>
-<li>A box lists their verification tokens. Write them down.</li>
+<li>A box lists their verification tokens. Write them down. You can also click the three dots, then <strong>Ownership verification details</strong>, to see how someone verified.</li>
 <li>Take each one off your website: the HTML file, the meta tag, the DNS record, or their Google Analytics or Tag Manager access.</li>
 <li>Back on Users and permissions, check <strong>Unused ownership tokens</strong> and click <strong>Verify removal</strong> (<a href="https://developers.google.com/search/blog/2024/04/search-console-ownership-token-management" target="_blank" rel="noopener noreferrer">Google Search Central Blog, Apr 2024</a>).</li>
 </ol>
+<figure><img src="${IMG}/gsc-users-step-4-verification-methods.webp" alt="Search Console Ownership verification details box showing an HTML tag verification method, boxed in orange" width="1200" height="740" loading="lazy" decoding="async" /><figcaption>Ownership verification details shows how each owner proved they own the site. Here it's an HTML tag (code blurred).</figcaption></figure>
 <p><strong>Be careful:</strong> Google warns the same token can also prove ownership for other Google tools. Check before you delete anything from your website, or ask your web person.</p>
 
 <h2 id="which">Which access does your marketing person need, and why?</h2>
@@ -216,9 +222,10 @@ export default function PostAddUserGoogleSearchConsole() {
         { "@type": "Person", "name": "Phelan Lewis", "url": "https://knowhowmarketinglab.com/about" }
       ],
       "publisher": { "@type": "Organization", "name": "KnowHow Marketing Lab", "url": "https://knowhowmarketinglab.com" },
-      "datePublished": "2026-12-18T12:00:00-08:00",
-      "dateModified": "2026-12-18T12:00:00-08:00",
+      "datePublished": "2026-12-29T12:00:00-08:00",
+      "dateModified": "2026-12-29T12:00:00-08:00",
       "inLanguage": "en-CA",
+      "image": [`${IMG_ABS}/gsc-add-user-hero-16x9.webp`, `${IMG_ABS}/gsc-add-user-hero-4x3.webp`, `${IMG_ABS}/gsc-add-user-hero-1x1.webp`],
       "mainEntityOfPage": { "@type": "WebPage", "@id": URL },
       "about": [{ "@type": "Thing", "name": "Google Search Console" }, { "@type": "Thing", "name": "User permissions" }],
       "articleSection": "Search Console",
@@ -255,6 +262,8 @@ export default function PostAddUserGoogleSearchConsole() {
       ['meta[property="og:description"]', DESCRIPTION],
       ['meta[property="og:url"]', URL],
       ['meta[property="og:type"]', 'article'],
+      ['meta[property="og:image"]', `${IMG_ABS}/gsc-add-user-hero.webp`],
+      ['meta[name="twitter:image"]', `${IMG_ABS}/gsc-add-user-hero.webp`],
       ['meta[name="twitter:title"]', META_TITLE],
       ['meta[name="twitter:description"]', DESCRIPTION],
     ] as const) { document.querySelector(sel)?.setAttribute('content', val); }
@@ -281,7 +290,7 @@ export default function PostAddUserGoogleSearchConsole() {
 
           <div className="flex items-center gap-3 mb-4">
             <span className="inline-block bg-[#e8f4f7] text-[#318599] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>SEO</span>
-            <span className="text-sm text-gray-400" style={{ fontFamily: 'DM Sans, sans-serif' }}>December 18, 2026</span>
+            <span className="text-sm text-gray-400" style={{ fontFamily: 'DM Sans, sans-serif' }}>December 29, 2026</span>
             <span className="text-sm text-gray-400" style={{ fontFamily: 'DM Sans, sans-serif' }}>7 min read</span>
           </div>
 
@@ -299,6 +308,19 @@ export default function PostAddUserGoogleSearchConsole() {
               <p className="text-xs text-gray-500" style={{ fontFamily: 'DM Sans, sans-serif' }}>KnowHow Marketing Lab</p>
             </div>
           </div>
+
+          <figure className="mb-10">
+            <img
+              src={`${IMG}/gsc-add-user-hero.webp`}
+              alt="KnowHow Marketing Lab header: Owner, Full or Restricted? with the Search Console Add user permission menu"
+              width={1200}
+              height={630}
+              className="w-full rounded-2xl shadow-md"
+              loading="eager"
+              fetchPriority="high"
+              itemProp="image"
+            />
+          </figure>
 
           <nav aria-label="Article sections" className="bg-gray-50 rounded-2xl p-6 mb-10 border border-gray-100">
             <p className="text-sm font-bold text-gray-700 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>In this guide:</p>
