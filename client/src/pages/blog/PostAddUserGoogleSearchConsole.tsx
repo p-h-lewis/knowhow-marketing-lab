@@ -33,11 +33,11 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: 'I removed our marketing person as an Owner. Why can I only add them back as Owner?',
-    a: 'Google says that when Search Console tells you a person "may only be added as Owner", that person already owns a parent property. For example, an Owner of the Domain property for your whole website. Check Users and permissions on the parent property too. If they are a verified owner there, remove them there first, then add them where you want them as a Full user.',
+    a: 'Google says that when Search Console tells you a person "may only be added as Owner", that person already owns a parent property. For example, an Owner of the Domain property for your whole website. Check the parent property too. A former owner can also stay owner-only while they still have edit rights in your Google Analytics or Publish rights in Tag Manager, because Google can use those to verify them again. To add them as Full, every one of those has to go first.',
   },
   {
     q: 'Why can I not change a verified owner to Full user?',
-    a: 'Google says a verified owner can be removed but not downgraded. Remove them, take their verification token off your website, then add them back as a Full user.',
+    a: 'Google says a verified owner can be removed but not downgraded. Remove them, take every verification token off your website, and take away their Analytics edit and Tag Manager Publish rights. Then you can add them back at a lower level.',
   },
   {
     q: 'I removed an owner. Why did they come back?',
@@ -60,9 +60,13 @@ const FAQS: { q: string; a: string }[] = [
 const POST_CONTENT = `
 <p><strong>Short answer:</strong> in Search Console, open your property, click <strong>Settings</strong>, then <strong>Users and permissions</strong>, then <strong>Add user</strong>. Type their Google email, pick the level, and click <strong>Add</strong>. Only an Owner can do this. Your marketing agency needs <strong>Owner</strong> while you work together, because linking Search Console to GA4 and managing users are Owner-only jobs. Full or Restricted suits people who only need to look.</p>
 
-<p>This week an office manager asked us a great question. She had removed our Owner access, planning to add us back as a Full user. Then Search Console would only let her add us back as an Owner. So which level is right for an agency, and why was it stuck?</p>
+<p>This one comes straight from our inbox.</p>
 
-<p>If you look after your business's Google accounts, this post is for you. You will learn what each access level means, which one to give your marketing person, and how to fix the "Owner only" problem.</p>
+<p>We work with a family-run painting company. Their office manager looks after all their Google accounts, and she does it well. When a new agency starts, she gives them the access they need. When the setup work is done, she moves them back down. That's a habit we wish every business had.</p>
+
+<p>So in December, she went into Search Console to move us from Owner to Full user. She removed our Owner access, clicked Add user, typed our email and picked Full. Search Console said no. The only choice it would give her for our email was Owner.</p>
+
+<p>Her question to us was simple: "If you know a way to add yourself back with only Full access, please let me know." We said we'd find out. Here is what we found, what it means for any business, and what you can actually do about it.</p>
 
 <div style="background:#FEF3E2;border-left:6px solid #E98C28;border-radius:12px;padding:18px 22px;margin:24px 0">
 <p style="margin:0 0 8px"><strong>Quick check: is this you?</strong> Answer yes or no to each:</p>
@@ -117,17 +121,42 @@ const POST_CONTENT = `
 <li>On <strong>Users and permissions</strong>, click the three dots next to the person.</li>
 <li>Click <strong>Change permissions</strong>, pick the new level and save.</li>
 </ol>
-<p><strong>No Change permissions option?</strong> Then that person is a <strong>verified owner</strong>. Google says verified owners can be removed, but not moved down to Full (<a href="${HELP_USERS}" target="_blank" rel="noopener noreferrer">source</a>). Remove them first, then add them back as Full.</p>
+<p><strong>No Change permissions option?</strong> Then that person is a <strong>verified owner</strong>. Google says verified owners can be removed, but not moved down to Full (<a href="${HELP_USERS}" target="_blank" rel="noopener noreferrer">source</a>). Remove them first, along with every token (see below), then add them back at the level you want.</p>
 
 <h2 id="owner-only">Fix: "This user may only be added as Owner"</h2>
-<p>This is the exact problem the office manager hit. Google's help page gives one reason for this message: <strong>the person already owns a parent property</strong> (<a href="${HELP_USERS}" target="_blank" rel="noopener noreferrer">source</a>).</p>
-<p>A parent property is a bigger one that covers this one. For example, a <strong>Domain</strong> property (it looks like <code>yourbusiness.com</code>, with no https) covers every version of your website. If your marketing person owns that, Search Console will only let you make them an Owner of the smaller ones too.</p>
+<p>This is the exact message the office manager hit. Here is what Google says, and what we think was going on.</p>
+
+<h3 id="why-owner-only">What Google says</h3>
+<ul>
+<li>The message means <strong>the person already owns a parent property</strong>, and adding them as Full or Restricted would be a demotion, which isn't allowed (<a href="${HELP_USERS}" target="_blank" rel="noopener noreferrer">source</a>).</li>
+<li>Verified owners <strong>can be removed but not downgraded</strong>.</li>
+<li>When you remove a verified owner, <strong>their tokens stay behind</strong>, and unless those tokens are deleted they can verify again.</li>
+<li>If someone verified through Google Analytics or Tag Manager, the way to switch that off for good is to change the Analytics or Tag Manager account the site uses, or take away that person's <strong>edit, Publish or Admin</strong> rights in it.</li>
+</ul>
+
+<h3 id="our-read">What we think was happening</h3>
+<p>This part is our read, not Google's words. Our agency still had <strong>Editor access in her Google Analytics</strong>, because we need it to do the work. Google can use that access as proof that we own the website. So even after she removed us, Search Console still treated our email as an owner it could not move down.</p>
+<p>A parent property, like a Domain property that covers the whole site, can cause the same message. Check both.</p>
+
+<h3 id="can-it-be-full">So can you add a former owner back as Full?</h3>
+<p>Yes, but only if you take away <strong>everything</strong> that proves they own the site. That means:</p>
 <ol>
-<li>Click the property list at the top left and look for every version of your website.</li>
-<li>Open each one and check <strong>Settings</strong>, <strong>Users and permissions</strong>.</li>
-<li>Where they are a verified owner, remove them (see the next section).</li>
-<li>Then add them back at the level you want. If it is your agency, Owner is what they need (see below).</li>
+<li>Remove them from every version of your website in Search Console, including any Domain property.</li>
+<li>Take their verification tokens off your website: the HTML file, meta tag or DNS record listed under <strong>Unused ownership tokens</strong>.</li>
+<li>Take away their <strong>edit</strong> rights in Google Analytics, and their <strong>Publish or Admin</strong> rights in Tag Manager.</li>
+<li>Then add them back as Full.</li>
 </ol>
+<p>The catch: step 3 also stops them working on your Analytics and Tag Manager. For an agency that manages your tracking, that usually isn't what you want.</p>
+
+<h3 id="your-options">Your three real options</h3>
+<table>
+<thead><tr><th>Option</th><th>What you give up</th></tr></thead>
+<tbody>
+<tr><td><strong>Keep your agency as Owner</strong> while you work together, and remove them when you stop.</td><td>Nothing, as long as you stay a verified owner and check the list.</td></tr>
+<tr><td><strong>Add a different email</strong> from your agency, one that has never been an owner, as Full.</td><td>Their reports and tools often sign in with the original email, so those may stop.</td></tr>
+<tr><td><strong>Strip all their tokens and access</strong>, then add them back as Full.</td><td>Their access to your Analytics and Tag Manager.</td></tr>
+</tbody>
+</table>
 <p>Still stuck? Take a screenshot of the message and the property name, and bring it to <a href="/community">The Lab</a>. We'll look at it with you.</p>
 
 <h2 id="remove">How to remove an owner for good</h2>
